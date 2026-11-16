@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you utilize these research artifacts, simulation models, or empirical datasets, please cite this package and the associated paper as below."
+title: "Replication Package: The Economics of Continuous Compliance"
+type: dataset
+authors:
+  - family-names: "Fadele"
+    given-names: "Ige Amos"
+    orcid: "https://orcid.org/0009-0005-7288-5188"
+    affiliation: "GRC Crest / Independent"
+repository-code: "https://github.com/igefadele/grccrest/tree/main/papers/paper4-economics-of-continuous-compliance-activity-based-costing"
+url: "https://github.com/igefadele/grccrest"
+license: "MIT"
+keywords:
+  - "replication package"
+  - "open science"
+  - "grccrest"
+  - "paper4-economics-of-continuous-compliance-activity-based-costing"
+
+preferred-citation:
+  type: article
+  title: "The Economics of Continuous Compliance — An Activity-Based Costing Model and Break-Even Analysis of Continuous Controls Monitoring (CCM) Platforms"
+  authors:
+    - family-names: "Fadele"
+      given-names: "Ige Amos"
+      orcid: "https://orcid.org/0009-0005-7288-5188"
+      affiliation: "GRC Crest / Independent"
+  year: 2026

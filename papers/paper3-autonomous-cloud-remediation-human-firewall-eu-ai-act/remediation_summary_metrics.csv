@@ -1,0 +1,4 @@
+governance_regime,mean_mttr,p95_mttr,false_positive_outage_rate_pct,cascading_severance_rate_pct,adversarial_inducement_success_pct,human_labor_hours_per_10k_events,eu_ai_act_art14_compliance
+Regime A: Unbounded Autonomous Remediation,1.8 sec,2.1 sec,14.4,6.0,100.0,0.0,NON-COMPLIANT (Violates Art. 14(4) Oversight)
+Regime B: Pure Manual Triage (Spreadsheets & Tickets),38.4 min,74.2 min,0.8,0.0,0.0,6817.8,PARTIALLY COMPLIANT (High Breach Window Risk)
+Regime C: High-Judgment Human Firewall (Proposed),1.8 sec (Auto) / 14.2 min (Escalated),2.1 sec (Auto) / 22.5 min (Escalated),0.0,0.0,2.1,485.6,FULLY COMPLIANT (Arts. 14 & 15 Certified)

@@ -1,0 +1,4 @@
+profile_name,workloads_N,frameworks_M,annual_manual_audit_cost_usd,annual_continuous_ccm_cost_usd,net_annual_savings_usd,roi_pct
+Profile A (Series A SaaS Startup),30,1,48200,38400,9800,25.5
+Profile B (Mid-Market Scale-Up),120,3,172600,54500,118100,68.4
+Profile C (Global Enterprise),650,4,684000,112800,571200,83.5

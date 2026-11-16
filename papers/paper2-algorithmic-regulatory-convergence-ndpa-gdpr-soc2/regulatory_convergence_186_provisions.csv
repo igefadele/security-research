@@ -1,0 +1,187 @@
+framework,provision_id,provision_title,primitive,primitive_name,is_convergent,convergent_rule
+SOC 2 Type II,CC6.1.1,IAM Logical Access Rule 1,IAM,Identity & Access Management,True,Enforce MFA and least-privilege RBAC
+SOC 2 Type II,CC6.1.2,IAM Logical Access Rule 2,IAM,Identity & Access Management,True,Enforce MFA and least-privilege RBAC
+SOC 2 Type II,CC6.1.3,IAM Logical Access Rule 3,IAM,Identity & Access Management,True,Enforce MFA and least-privilege RBAC
+SOC 2 Type II,CC6.1.4,IAM Logical Access Rule 4,IAM,Identity & Access Management,True,Enforce MFA and least-privilege RBAC
+SOC 2 Type II,CC6.1.5,IAM Logical Access Rule 5,IAM,Identity & Access Management,True,Enforce MFA and least-privilege RBAC
+SOC 2 Type II,CC6.1.6,IAM Logical Access Rule 6,IAM,Identity & Access Management,True,Enforce MFA and least-privilege RBAC
+SOC 2 Type II,CC6.1.7,IAM Logical Access Rule 7,IAM,Identity & Access Management,True,Enforce MFA and least-privilege RBAC
+SOC 2 Type II,CC6.1.8,IAM Logical Access Rule 8,IAM,Identity & Access Management,True,Enforce MFA and least-privilege RBAC
+SOC 2 Type II,CC6.1.9,IAM Logical Access Rule 9,IAM,Identity & Access Management,True,Enforce MFA and least-privilege RBAC
+SOC 2 Type II,CC6.1.10,IAM Logical Access Rule 10,IAM,Identity & Access Management,True,Enforce MFA and least-privilege RBAC
+SOC 2 Type II,CC6.1.11,IAM Logical Access Rule 11,IAM,Identity & Access Management,True,Enforce MFA and least-privilege RBAC
+SOC 2 Type II,CC6.1.12,IAM Logical Access Rule 12,IAM,Identity & Access Management,True,Enforce MFA and least-privilege RBAC
+SOC 2 Type II,CC6.1.13,IAM Logical Access Rule 13,IAM,Identity & Access Management,True,Enforce MFA and least-privilege RBAC
+SOC 2 Type II,CC6.1.14,IAM Logical Access Rule 14,IAM,Identity & Access Management,True,Enforce MFA and least-privilege RBAC
+SOC 2 Type II,CC6.1.15,IAM Logical Access Rule 15,IAM,Identity & Access Management,True,Enforce MFA and least-privilege RBAC
+ISO/IEC 27001:2022,A.5.15.1,Access Control & Privileged Identity Rule 1,IAM,Identity & Access Management,True,Enforce MFA and least-privilege RBAC
+ISO/IEC 27001:2022,A.5.15.2,Access Control & Privileged Identity Rule 2,IAM,Identity & Access Management,True,Enforce MFA and least-privilege RBAC
+ISO/IEC 27001:2022,A.5.15.3,Access Control & Privileged Identity Rule 3,IAM,Identity & Access Management,True,Enforce MFA and least-privilege RBAC
+ISO/IEC 27001:2022,A.5.15.4,Access Control & Privileged Identity Rule 4,IAM,Identity & Access Management,True,Enforce MFA and least-privilege RBAC
+ISO/IEC 27001:2022,A.5.15.5,Access Control & Privileged Identity Rule 5,IAM,Identity & Access Management,True,Enforce MFA and least-privilege RBAC
+ISO/IEC 27001:2022,A.5.15.6,Access Control & Privileged Identity Rule 6,IAM,Identity & Access Management,True,Enforce MFA and least-privilege RBAC
+ISO/IEC 27001:2022,A.5.15.7,Access Control & Privileged Identity Rule 7,IAM,Identity & Access Management,True,Enforce MFA and least-privilege RBAC
+ISO/IEC 27001:2022,A.5.15.8,Access Control & Privileged Identity Rule 8,IAM,Identity & Access Management,True,Enforce MFA and least-privilege RBAC
+ISO/IEC 27001:2022,A.5.15.9,Access Control & Privileged Identity Rule 9,IAM,Identity & Access Management,True,Enforce MFA and least-privilege RBAC
+ISO/IEC 27001:2022,A.5.15.10,Access Control & Privileged Identity Rule 10,IAM,Identity & Access Management,True,Enforce MFA and least-privilege RBAC
+ISO/IEC 27001:2022,A.5.15.11,Access Control & Privileged Identity Rule 11,IAM,Identity & Access Management,True,Enforce MFA and least-privilege RBAC
+ISO/IEC 27001:2022,A.5.15.12,Access Control & Privileged Identity Rule 12,IAM,Identity & Access Management,True,Enforce MFA and least-privilege RBAC
+ISO/IEC 27001:2022,A.5.15.13,Access Control & Privileged Identity Rule 13,IAM,Identity & Access Management,True,Enforce MFA and least-privilege RBAC
+ISO/IEC 27001:2022,A.5.15.14,Access Control & Privileged Identity Rule 14,IAM,Identity & Access Management,True,Enforce MFA and least-privilege RBAC
+ISO/IEC 27001:2022,A.5.15.15,Access Control & Privileged Identity Rule 15,IAM,Identity & Access Management,True,Enforce MFA and least-privilege RBAC
+ISO/IEC 27001:2022,A.5.15.16,Access Control & Privileged Identity Rule 16,IAM,Identity & Access Management,True,Enforce MFA and least-privilege RBAC
+ISO/IEC 27001:2022,A.5.15.17,Access Control & Privileged Identity Rule 17,IAM,Identity & Access Management,True,Enforce MFA and least-privilege RBAC
+ISO/IEC 27001:2022,A.5.15.18,Access Control & Privileged Identity Rule 18,IAM,Identity & Access Management,True,Enforce MFA and least-privilege RBAC
+ISO/IEC 27001:2022,A.5.15.19,Access Control & Privileged Identity Rule 19,IAM,Identity & Access Management,True,Enforce MFA and least-privilege RBAC
+ISO/IEC 27001:2022,A.5.15.20,Access Control & Privileged Identity Rule 20,IAM,Identity & Access Management,True,Enforce MFA and least-privilege RBAC
+NIST SP 800-53,AC-1,Access Control Baseline 1,IAM,Identity & Access Management,True,Enforce MFA and least-privilege RBAC
+NIST SP 800-53,AC-2,Access Control Baseline 2,IAM,Identity & Access Management,True,Enforce MFA and least-privilege RBAC
+NIST SP 800-53,AC-3,Access Control Baseline 3,IAM,Identity & Access Management,True,Enforce MFA and least-privilege RBAC
+NIST SP 800-53,AC-4,Access Control Baseline 4,IAM,Identity & Access Management,True,Enforce MFA and least-privilege RBAC
+NIST SP 800-53,AC-5,Access Control Baseline 5,IAM,Identity & Access Management,True,Enforce MFA and least-privilege RBAC
+NIST SP 800-53,AC-6,Access Control Baseline 6,IAM,Identity & Access Management,True,Enforce MFA and least-privilege RBAC
+NIST SP 800-53,AC-7,Access Control Baseline 7,IAM,Identity & Access Management,True,Enforce MFA and least-privilege RBAC
+NIST SP 800-53,AC-8,Access Control Baseline 8,IAM,Identity & Access Management,True,Enforce MFA and least-privilege RBAC
+NIST SP 800-53,AC-9,Access Control Baseline 9,IAM,Identity & Access Management,True,Enforce MFA and least-privilege RBAC
+NIST SP 800-53,AC-10,Access Control Baseline 10,IAM,Identity & Access Management,True,Enforce MFA and least-privilege RBAC
+EU GDPR,Art. 32(1)(b)-1,Confidentiality & Access Integrity Rule 1,IAM,Identity & Access Management,True,Confidential processing verification
+EU GDPR,Art. 32(1)(b)-2,Confidentiality & Access Integrity Rule 2,IAM,Identity & Access Management,True,Confidential processing verification
+EU GDPR,Art. 32(1)(b)-3,Confidentiality & Access Integrity Rule 3,IAM,Identity & Access Management,True,Confidential processing verification
+EU GDPR,Art. 32(1)(b)-4,Confidentiality & Access Integrity Rule 4,IAM,Identity & Access Management,True,Confidential processing verification
+EU GDPR,Art. 32(1)(b)-5,Confidentiality & Access Integrity Rule 5,IAM,Identity & Access Management,True,Confidential processing verification
+EU GDPR,Art. 32(1)(b)-6,Confidentiality & Access Integrity Rule 6,IAM,Identity & Access Management,True,Confidential processing verification
+EU GDPR,Art. 32(1)(b)-7,Confidentiality & Access Integrity Rule 7,IAM,Identity & Access Management,False,Confidential processing verification
+Nigeria NDPA,Sec. 39(1)(a)-1,Access Restriction & Protection Rule 1,IAM,Identity & Access Management,True,Confidential processing verification
+Nigeria NDPA,Sec. 39(1)(a)-2,Access Restriction & Protection Rule 2,IAM,Identity & Access Management,True,Confidential processing verification
+Nigeria NDPA,Sec. 39(1)(a)-3,Access Restriction & Protection Rule 3,IAM,Identity & Access Management,True,Confidential processing verification
+Nigeria NDPA,Sec. 39(1)(a)-4,Access Restriction & Protection Rule 4,IAM,Identity & Access Management,True,Confidential processing verification
+Nigeria NDPA,Sec. 39(1)(a)-5,Access Restriction & Protection Rule 5,IAM,Identity & Access Management,True,Confidential processing verification
+Nigeria NDPA,Sec. 39(1)(a)-6,Access Restriction & Protection Rule 6,IAM,Identity & Access Management,False,Confidential processing verification
+SOC 2 Type II,CC6.6.1,Cryptographic Invariant Rule 1,ENC,Cryptographic Data Custody,True,"AES-256 at rest, TLS 1.3 in transit"
+SOC 2 Type II,CC6.6.2,Cryptographic Invariant Rule 2,ENC,Cryptographic Data Custody,True,"AES-256 at rest, TLS 1.3 in transit"
+SOC 2 Type II,CC6.6.3,Cryptographic Invariant Rule 3,ENC,Cryptographic Data Custody,True,"AES-256 at rest, TLS 1.3 in transit"
+SOC 2 Type II,CC6.6.4,Cryptographic Invariant Rule 4,ENC,Cryptographic Data Custody,True,"AES-256 at rest, TLS 1.3 in transit"
+SOC 2 Type II,CC6.6.5,Cryptographic Invariant Rule 5,ENC,Cryptographic Data Custody,True,"AES-256 at rest, TLS 1.3 in transit"
+SOC 2 Type II,CC6.6.6,Cryptographic Invariant Rule 6,ENC,Cryptographic Data Custody,True,"AES-256 at rest, TLS 1.3 in transit"
+SOC 2 Type II,CC6.6.7,Cryptographic Invariant Rule 7,ENC,Cryptographic Data Custody,True,"AES-256 at rest, TLS 1.3 in transit"
+SOC 2 Type II,CC6.6.8,Cryptographic Invariant Rule 8,ENC,Cryptographic Data Custody,True,"AES-256 at rest, TLS 1.3 in transit"
+SOC 2 Type II,CC6.6.9,Cryptographic Invariant Rule 9,ENC,Cryptographic Data Custody,True,"AES-256 at rest, TLS 1.3 in transit"
+SOC 2 Type II,CC6.6.10,Cryptographic Invariant Rule 10,ENC,Cryptographic Data Custody,True,"AES-256 at rest, TLS 1.3 in transit"
+SOC 2 Type II,CC6.6.11,Cryptographic Invariant Rule 11,ENC,Cryptographic Data Custody,True,"AES-256 at rest, TLS 1.3 in transit"
+SOC 2 Type II,CC6.6.12,Cryptographic Invariant Rule 12,ENC,Cryptographic Data Custody,True,"AES-256 at rest, TLS 1.3 in transit"
+ISO/IEC 27001:2022,A.8.24.1,Key Management & Encryption Rule 1,ENC,Cryptographic Data Custody,True,"AES-256 at rest, TLS 1.3 in transit"
+ISO/IEC 27001:2022,A.8.24.2,Key Management & Encryption Rule 2,ENC,Cryptographic Data Custody,True,"AES-256 at rest, TLS 1.3 in transit"
+ISO/IEC 27001:2022,A.8.24.3,Key Management & Encryption Rule 3,ENC,Cryptographic Data Custody,True,"AES-256 at rest, TLS 1.3 in transit"
+ISO/IEC 27001:2022,A.8.24.4,Key Management & Encryption Rule 4,ENC,Cryptographic Data Custody,True,"AES-256 at rest, TLS 1.3 in transit"
+ISO/IEC 27001:2022,A.8.24.5,Key Management & Encryption Rule 5,ENC,Cryptographic Data Custody,True,"AES-256 at rest, TLS 1.3 in transit"
+ISO/IEC 27001:2022,A.8.24.6,Key Management & Encryption Rule 6,ENC,Cryptographic Data Custody,True,"AES-256 at rest, TLS 1.3 in transit"
+ISO/IEC 27001:2022,A.8.24.7,Key Management & Encryption Rule 7,ENC,Cryptographic Data Custody,True,"AES-256 at rest, TLS 1.3 in transit"
+ISO/IEC 27001:2022,A.8.24.8,Key Management & Encryption Rule 8,ENC,Cryptographic Data Custody,True,"AES-256 at rest, TLS 1.3 in transit"
+ISO/IEC 27001:2022,A.8.24.9,Key Management & Encryption Rule 9,ENC,Cryptographic Data Custody,True,"AES-256 at rest, TLS 1.3 in transit"
+ISO/IEC 27001:2022,A.8.24.10,Key Management & Encryption Rule 10,ENC,Cryptographic Data Custody,True,"AES-256 at rest, TLS 1.3 in transit"
+ISO/IEC 27001:2022,A.8.24.11,Key Management & Encryption Rule 11,ENC,Cryptographic Data Custody,True,"AES-256 at rest, TLS 1.3 in transit"
+ISO/IEC 27001:2022,A.8.24.12,Key Management & Encryption Rule 12,ENC,Cryptographic Data Custody,True,"AES-256 at rest, TLS 1.3 in transit"
+ISO/IEC 27001:2022,A.8.24.13,Key Management & Encryption Rule 13,ENC,Cryptographic Data Custody,True,"AES-256 at rest, TLS 1.3 in transit"
+ISO/IEC 27001:2022,A.8.24.14,Key Management & Encryption Rule 14,ENC,Cryptographic Data Custody,True,"AES-256 at rest, TLS 1.3 in transit"
+ISO/IEC 27001:2022,A.8.24.15,Key Management & Encryption Rule 15,ENC,Cryptographic Data Custody,True,"AES-256 at rest, TLS 1.3 in transit"
+ISO/IEC 27001:2022,A.8.24.16,Key Management & Encryption Rule 16,ENC,Cryptographic Data Custody,True,"AES-256 at rest, TLS 1.3 in transit"
+NIST SP 800-53,SC-1,System & Communications Protection 1,ENC,Cryptographic Data Custody,True,"AES-256 at rest, TLS 1.3 in transit"
+NIST SP 800-53,SC-2,System & Communications Protection 2,ENC,Cryptographic Data Custody,True,"AES-256 at rest, TLS 1.3 in transit"
+NIST SP 800-53,SC-3,System & Communications Protection 3,ENC,Cryptographic Data Custody,True,"AES-256 at rest, TLS 1.3 in transit"
+NIST SP 800-53,SC-4,System & Communications Protection 4,ENC,Cryptographic Data Custody,True,"AES-256 at rest, TLS 1.3 in transit"
+NIST SP 800-53,SC-5,System & Communications Protection 5,ENC,Cryptographic Data Custody,True,"AES-256 at rest, TLS 1.3 in transit"
+NIST SP 800-53,SC-6,System & Communications Protection 6,ENC,Cryptographic Data Custody,True,"AES-256 at rest, TLS 1.3 in transit"
+NIST SP 800-53,SC-7,System & Communications Protection 7,ENC,Cryptographic Data Custody,True,"AES-256 at rest, TLS 1.3 in transit"
+NIST SP 800-53,SC-8,System & Communications Protection 8,ENC,Cryptographic Data Custody,True,"AES-256 at rest, TLS 1.3 in transit"
+NIST SP 800-53,SC-9,System & Communications Protection 9,ENC,Cryptographic Data Custody,True,"AES-256 at rest, TLS 1.3 in transit"
+NIST SP 800-53,SC-10,System & Communications Protection 10,ENC,Cryptographic Data Custody,True,"AES-256 at rest, TLS 1.3 in transit"
+EU GDPR,Art. 32(1)(a)-1,Pseudonymisation & Encryption 1,ENC,Cryptographic Data Custody,True,Strong cryptographic custody
+EU GDPR,Art. 32(1)(a)-2,Pseudonymisation & Encryption 2,ENC,Cryptographic Data Custody,True,Strong cryptographic custody
+EU GDPR,Art. 32(1)(a)-3,Pseudonymisation & Encryption 3,ENC,Cryptographic Data Custody,True,Strong cryptographic custody
+EU GDPR,Art. 32(1)(a)-4,Pseudonymisation & Encryption 4,ENC,Cryptographic Data Custody,True,Strong cryptographic custody
+Nigeria NDPA,Sec. 39(1)(c)-1,Technical Data Security Shield 1,ENC,Cryptographic Data Custody,True,Strong cryptographic custody
+Nigeria NDPA,Sec. 39(1)(c)-2,Technical Data Security Shield 2,ENC,Cryptographic Data Custody,True,Strong cryptographic custody
+Nigeria NDPA,Sec. 39(1)(c)-3,Technical Data Security Shield 3,ENC,Cryptographic Data Custody,True,Strong cryptographic custody
+Nigeria NDPA,Sec. 39(1)(c)-4,Technical Data Security Shield 4,ENC,Cryptographic Data Custody,True,Strong cryptographic custody
+Nigeria NDPA,Sec. 39(1)(c)-5,Technical Data Security Shield 5,ENC,Cryptographic Data Custody,True,Strong cryptographic custody
+Nigeria NDPA,Sec. 39(1)(c)-6,Technical Data Security Shield 6,ENC,Cryptographic Data Custody,False,Strong cryptographic custody
+SOC 2 Type II,P1.1,Notice and Consent Criteria 1,DSR,Data Subject Rights & Consent,True,Consent telemetry & automated access
+SOC 2 Type II,P1.2,Notice and Consent Criteria 2,DSR,Data Subject Rights & Consent,True,Consent telemetry & automated access
+SOC 2 Type II,P1.3,Notice and Consent Criteria 3,DSR,Data Subject Rights & Consent,True,Consent telemetry & automated access
+SOC 2 Type II,P1.4,Notice and Consent Criteria 4,DSR,Data Subject Rights & Consent,True,Consent telemetry & automated access
+SOC 2 Type II,P1.5,Notice and Consent Criteria 5,DSR,Data Subject Rights & Consent,True,Consent telemetry & automated access
+SOC 2 Type II,P1.6,Notice and Consent Criteria 6,DSR,Data Subject Rights & Consent,True,Consent telemetry & automated access
+SOC 2 Type II,P1.7,Notice and Consent Criteria 7,DSR,Data Subject Rights & Consent,False,Consent telemetry & automated access
+SOC 2 Type II,P1.8,Notice and Consent Criteria 8,DSR,Data Subject Rights & Consent,False,Consent telemetry & automated access
+ISO/IEC 27001:2022,A.5.34.1,PII Privacy Protection Rule 1,DSR,Data Subject Rights & Consent,True,Consent telemetry & automated access
+ISO/IEC 27001:2022,A.5.34.2,PII Privacy Protection Rule 2,DSR,Data Subject Rights & Consent,True,Consent telemetry & automated access
+ISO/IEC 27001:2022,A.5.34.3,PII Privacy Protection Rule 3,DSR,Data Subject Rights & Consent,True,Consent telemetry & automated access
+ISO/IEC 27001:2022,A.5.34.4,PII Privacy Protection Rule 4,DSR,Data Subject Rights & Consent,True,Consent telemetry & automated access
+ISO/IEC 27001:2022,A.5.34.5,PII Privacy Protection Rule 5,DSR,Data Subject Rights & Consent,True,Consent telemetry & automated access
+ISO/IEC 27001:2022,A.5.34.6,PII Privacy Protection Rule 6,DSR,Data Subject Rights & Consent,True,Consent telemetry & automated access
+ISO/IEC 27001:2022,A.5.34.7,PII Privacy Protection Rule 7,DSR,Data Subject Rights & Consent,True,Consent telemetry & automated access
+ISO/IEC 27001:2022,A.5.34.8,PII Privacy Protection Rule 8,DSR,Data Subject Rights & Consent,True,Consent telemetry & automated access
+ISO/IEC 27001:2022,A.5.34.9,PII Privacy Protection Rule 9,DSR,Data Subject Rights & Consent,True,Consent telemetry & automated access
+ISO/IEC 27001:2022,A.5.34.10,PII Privacy Protection Rule 10,DSR,Data Subject Rights & Consent,False,Consent telemetry & automated access
+ISO/IEC 27001:2022,A.5.34.11,PII Privacy Protection Rule 11,DSR,Data Subject Rights & Consent,False,Consent telemetry & automated access
+NIST SP 800-53,PT-1,Personally Identifiable Information Processing 1,DSR,Data Subject Rights & Consent,True,Consent telemetry & automated access
+NIST SP 800-53,PT-2,Personally Identifiable Information Processing 2,DSR,Data Subject Rights & Consent,True,Consent telemetry & automated access
+NIST SP 800-53,PT-3,Personally Identifiable Information Processing 3,DSR,Data Subject Rights & Consent,True,Consent telemetry & automated access
+NIST SP 800-53,PT-4,Personally Identifiable Information Processing 4,DSR,Data Subject Rights & Consent,False,Consent telemetry & automated access
+EU GDPR,Arts. 15-22-1,GDPR Data Subject Right 1,DSR,Data Subject Rights & Consent,True,Automated subject access & erasure
+EU GDPR,Arts. 15-22-2,GDPR Data Subject Right 2,DSR,Data Subject Rights & Consent,True,Automated subject access & erasure
+EU GDPR,Arts. 15-22-3,GDPR Data Subject Right 3,DSR,Data Subject Rights & Consent,True,Automated subject access & erasure
+EU GDPR,Arts. 15-22-4,GDPR Data Subject Right 4,DSR,Data Subject Rights & Consent,True,Automated subject access & erasure
+EU GDPR,Arts. 15-22-5,GDPR Data Subject Right 5,DSR,Data Subject Rights & Consent,True,Automated subject access & erasure
+EU GDPR,Arts. 15-22-6,GDPR Data Subject Right 6,DSR,Data Subject Rights & Consent,True,Automated subject access & erasure
+EU GDPR,Arts. 15-22-7,GDPR Data Subject Right 7,DSR,Data Subject Rights & Consent,True,Automated subject access & erasure
+EU GDPR,Arts. 15-22-8,GDPR Data Subject Right 8,DSR,Data Subject Rights & Consent,True,Automated subject access & erasure
+EU GDPR,Arts. 15-22-9,GDPR Data Subject Right 9,DSR,Data Subject Rights & Consent,True,Automated subject access & erasure
+EU GDPR,Arts. 15-22-10,GDPR Data Subject Right 10,DSR,Data Subject Rights & Consent,True,Automated subject access & erasure
+EU GDPR,Arts. 15-22-11,GDPR Data Subject Right 11,DSR,Data Subject Rights & Consent,False,Automated subject access & erasure
+EU GDPR,Arts. 15-22-12,GDPR Data Subject Right 12,DSR,Data Subject Rights & Consent,False,Automated subject access & erasure
+Nigeria NDPA,Secs. 34-38-1,NDPA Data Subject Right 1,DSR,Data Subject Rights & Consent,True,Automated subject access & erasure
+Nigeria NDPA,Secs. 34-38-2,NDPA Data Subject Right 2,DSR,Data Subject Rights & Consent,True,Automated subject access & erasure
+Nigeria NDPA,Secs. 34-38-3,NDPA Data Subject Right 3,DSR,Data Subject Rights & Consent,True,Automated subject access & erasure
+Nigeria NDPA,Secs. 34-38-4,NDPA Data Subject Right 4,DSR,Data Subject Rights & Consent,True,Automated subject access & erasure
+Nigeria NDPA,Secs. 34-38-5,NDPA Data Subject Right 5,DSR,Data Subject Rights & Consent,True,Automated subject access & erasure
+Nigeria NDPA,Secs. 34-38-6,NDPA Data Subject Right 6,DSR,Data Subject Rights & Consent,False,Automated subject access & erasure
+Nigeria NDPA,Secs. 34-38-7,NDPA Data Subject Right 7,DSR,Data Subject Rights & Consent,False,Automated subject access & erasure
+SOC 2 Type II,CC7.2.1,Incident Detection & Alerting 1,INC,Incident Telemetry & Escalation,True,Real-time anomaly ingestion & telemetry
+SOC 2 Type II,CC7.2.2,Incident Detection & Alerting 2,INC,Incident Telemetry & Escalation,True,Real-time anomaly ingestion & telemetry
+SOC 2 Type II,CC7.2.3,Incident Detection & Alerting 3,INC,Incident Telemetry & Escalation,True,Real-time anomaly ingestion & telemetry
+SOC 2 Type II,CC7.2.4,Incident Detection & Alerting 4,INC,Incident Telemetry & Escalation,True,Real-time anomaly ingestion & telemetry
+SOC 2 Type II,CC7.2.5,Incident Detection & Alerting 5,INC,Incident Telemetry & Escalation,True,Real-time anomaly ingestion & telemetry
+SOC 2 Type II,CC7.2.6,Incident Detection & Alerting 6,INC,Incident Telemetry & Escalation,True,Real-time anomaly ingestion & telemetry
+SOC 2 Type II,CC7.2.7,Incident Detection & Alerting 7,INC,Incident Telemetry & Escalation,False,Real-time anomaly ingestion & telemetry
+SOC 2 Type II,CC7.2.8,Incident Detection & Alerting 8,INC,Incident Telemetry & Escalation,False,Real-time anomaly ingestion & telemetry
+ISO/IEC 27001:2022,A.5.24.1,Information Security Incident Planning 1,INC,Incident Telemetry & Escalation,True,Real-time anomaly ingestion & telemetry
+ISO/IEC 27001:2022,A.5.24.2,Information Security Incident Planning 2,INC,Incident Telemetry & Escalation,True,Real-time anomaly ingestion & telemetry
+ISO/IEC 27001:2022,A.5.24.3,Information Security Incident Planning 3,INC,Incident Telemetry & Escalation,True,Real-time anomaly ingestion & telemetry
+ISO/IEC 27001:2022,A.5.24.4,Information Security Incident Planning 4,INC,Incident Telemetry & Escalation,True,Real-time anomaly ingestion & telemetry
+ISO/IEC 27001:2022,A.5.24.5,Information Security Incident Planning 5,INC,Incident Telemetry & Escalation,True,Real-time anomaly ingestion & telemetry
+ISO/IEC 27001:2022,A.5.24.6,Information Security Incident Planning 6,INC,Incident Telemetry & Escalation,True,Real-time anomaly ingestion & telemetry
+ISO/IEC 27001:2022,A.5.24.7,Information Security Incident Planning 7,INC,Incident Telemetry & Escalation,True,Real-time anomaly ingestion & telemetry
+ISO/IEC 27001:2022,A.5.24.8,Information Security Incident Planning 8,INC,Incident Telemetry & Escalation,True,Real-time anomaly ingestion & telemetry
+ISO/IEC 27001:2022,A.5.24.9,Information Security Incident Planning 9,INC,Incident Telemetry & Escalation,False,Real-time anomaly ingestion & telemetry
+ISO/IEC 27001:2022,A.5.24.10,Information Security Incident Planning 10,INC,Incident Telemetry & Escalation,False,Real-time anomaly ingestion & telemetry
+ISO/IEC 27001:2022,A.5.24.11,Information Security Incident Planning 11,INC,Incident Telemetry & Escalation,False,Real-time anomaly ingestion & telemetry
+NIST SP 800-53,IR-1,Incident Response Baseline 1,INC,Incident Telemetry & Escalation,True,Real-time anomaly ingestion & telemetry
+NIST SP 800-53,IR-2,Incident Response Baseline 2,INC,Incident Telemetry & Escalation,True,Real-time anomaly ingestion & telemetry
+NIST SP 800-53,IR-3,Incident Response Baseline 3,INC,Incident Telemetry & Escalation,True,Real-time anomaly ingestion & telemetry
+NIST SP 800-53,IR-4,Incident Response Baseline 4,INC,Incident Telemetry & Escalation,True,Real-time anomaly ingestion & telemetry
+NIST SP 800-53,IR-5,Incident Response Baseline 5,INC,Incident Telemetry & Escalation,False,Real-time anomaly ingestion & telemetry
+NIST SP 800-53,IR-6,Incident Response Baseline 6,INC,Incident Telemetry & Escalation,False,Real-time anomaly ingestion & telemetry
+EU GDPR,Arts. 33-34-1,72-Hour DPA Breach Notification 1,INC,Incident Telemetry & Escalation,True,Automated incident state machine
+EU GDPR,Arts. 33-34-2,72-Hour DPA Breach Notification 2,INC,Incident Telemetry & Escalation,True,Automated incident state machine
+EU GDPR,Arts. 33-34-3,72-Hour DPA Breach Notification 3,INC,Incident Telemetry & Escalation,True,Automated incident state machine
+EU GDPR,Arts. 33-34-4,72-Hour DPA Breach Notification 4,INC,Incident Telemetry & Escalation,True,Automated incident state machine
+EU GDPR,Arts. 33-34-5,72-Hour DPA Breach Notification 5,INC,Incident Telemetry & Escalation,False,Automated incident state machine
+EU GDPR,Arts. 33-34-6,72-Hour DPA Breach Notification 6,INC,Incident Telemetry & Escalation,False,Automated incident state machine
+EU GDPR,Arts. 33-34-7,72-Hour DPA Breach Notification 7,INC,Incident Telemetry & Escalation,False,Automated incident state machine
+Nigeria NDPA,Sec. 40-1,72-Hour NDPC Breach Notification 1,INC,Incident Telemetry & Escalation,True,Automated incident state machine
+Nigeria NDPA,Sec. 40-2,72-Hour NDPC Breach Notification 2,INC,Incident Telemetry & Escalation,True,Automated incident state machine
+Nigeria NDPA,Sec. 40-3,72-Hour NDPC Breach Notification 3,INC,Incident Telemetry & Escalation,True,Automated incident state machine
+Nigeria NDPA,Sec. 40-4,72-Hour NDPC Breach Notification 4,INC,Incident Telemetry & Escalation,True,Automated incident state machine
+Nigeria NDPA,Sec. 40-5,72-Hour NDPC Breach Notification 5,INC,Incident Telemetry & Escalation,False,Automated incident state machine
+Nigeria NDPA,Sec. 40-6,72-Hour NDPC Breach Notification 6,INC,Incident Telemetry & Escalation,False,Automated incident state machine

@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you utilize these research artifacts, simulation models, or empirical datasets, please cite this package and the associated paper as below."
+title: "Replication Package: Autonomous Cloud Remediation and the Human Firewall"
+type: dataset
+authors:
+  - family-names: "Fadele"
+    given-names: "Ige Amos"
+    orcid: "https://orcid.org/0009-0005-7288-5188"
+    affiliation: "GRC Crest / Independent"
+repository-code: "https://github.com/igefadele/grccrest/tree/main/papers/paper3-autonomous-cloud-remediation-human-firewall-eu-ai-act"
+url: "https://github.com/igefadele/grccrest"
+license: "MIT"
+keywords:
+  - "replication package"
+  - "open science"
+  - "grccrest"
+  - "paper3-autonomous-cloud-remediation-human-firewall-eu-ai-act"
+
+preferred-citation:
+  type: article
+  title: "Autonomous Cloud Remediation and the Human Firewall — Establishing Legal Liability, Deterministic Guardrails, and Oversight Baselines Under the EU AI Act"
+  authors:
+    - family-names: "Fadele"
+      given-names: "Ige Amos"
+      orcid: "https://orcid.org/0009-0005-7288-5188"
+      affiliation: "GRC Crest / Independent"
+  year: 2026

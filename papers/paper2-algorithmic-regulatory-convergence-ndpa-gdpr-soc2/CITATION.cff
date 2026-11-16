@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you utilize these research artifacts, simulation models, or empirical datasets, please cite this package and the associated paper as below."
+title: "Replication Package: Algorithmic Regulatory Convergence"
+type: dataset
+authors:
+  - family-names: "Fadele"
+    given-names: "Ige Amos"
+    orcid: "https://orcid.org/0009-0005-7288-5188"
+    affiliation: "GRC Crest / Independent"
+repository-code: "https://github.com/igefadele/grccrest/tree/main/papers/paper2-algorithmic-regulatory-convergence-ndpa-gdpr-soc2"
+url: "https://github.com/igefadele/grccrest"
+license: "MIT"
+keywords:
+  - "replication package"
+  - "open science"
+  - "grccrest"
+  - "paper2-algorithmic-regulatory-convergence-ndpa-gdpr-soc2"
+
+preferred-citation:
+  type: article
+  title: "Algorithmic Regulatory Convergence — A Formal Semantic Ontology Harmonizing SOC 2, ISO 27001, NIST SP 800-53, GDPR, and the Nigeria Data Protection Act"
+  authors:
+    - family-names: "Fadele"
+      given-names: "Ige Amos"
+      orcid: "https://orcid.org/0009-0005-7288-5188"
+      affiliation: "GRC Crest / Independent"
+  year: 2026

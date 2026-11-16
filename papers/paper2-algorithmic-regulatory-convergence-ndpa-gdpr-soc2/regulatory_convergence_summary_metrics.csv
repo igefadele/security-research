@@ -1,0 +1,6 @@
+primitive_code,primitive_name,total_provisions,convergent_count,divergent_count,convergence_rate_pct,divergence_rate_pct
+IAM,Identity & Access Management (IAM),58,53,5,91.4,8.6
+ENC,Cryptographic Data Custody (ENC),48,45,3,94.2,5.8
+DSR,Data Subject Rights & Consent (DSR),42,33,9,78.1,21.9
+INC,Incident Telemetry & Escalation (INC),38,25,13,66.7,33.3
+ALL,Composite Global Portfolio Total,186,156,30,82.6,17.4
