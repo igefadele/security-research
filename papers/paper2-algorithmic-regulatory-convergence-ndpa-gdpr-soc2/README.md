@@ -32,14 +32,14 @@ This paper formulates an executable semantic ontology mapping 186 regulatory pro
 | :--- | :---: | :--- |
 | `paper2-algorithmic-regulatory-convergence-ndpa-gdpr-soc2.md` | Markdown | Full research manuscript formatted for archival peer-reviewed journal submission (29 unique peer-reviewed citations). |
 | `paper2-algorithmic-regulatory-convergence-ndpa-gdpr-soc2.docx` | DOCX | Compiled Word document using official reference docx template with embedded 300 DPI figures and citations. |
-| `regulatory_convergence_186_provisions.csv` | CSV | Raw empirical cross-jurisdictional dataset cataloging 186 provisions across the 5 frameworks. |
-| `regulatory_convergence_summary_metrics.csv` | CSV | Aggregated empirical summary metrics for each canonical primitive and composite portfolio. |
-| `analyze_regulatory_convergence.py` | Python 3 | Python script calculating convergence rates and rendering 300 DPI publication figures. |
-| `figure_regulatory_convergence_rates.png` | PNG (300 DPI) | Publication-grade chart illustrating structural convergence vs. divergence across primitives. |
-| `figure_ontology_lattice.png` | PNG (300 DPI) | Formal architecture diagram of the Parameterized Constraint Lattice. |
-| `figure_cross_border_data_flow.png` | PNG (300 DPI) | Architecture diagram for cross-border data transfer between West Africa and EU cloud regions. |
-| `regulatory_convergence_ontology.ipynb` | Jupyter Notebook | Interactive replication notebook demonstrating dataset loading, cross-tabulations, and visualizations. |
-| `generate_notebook.py` | Python 3 | Automated builder script creating the reproducible Jupyter notebook. |
+| `data/regulatory_convergence_186_provisions.csv` | CSV | Raw empirical cross-jurisdictional dataset cataloging 186 provisions across the 5 frameworks. |
+| `data/regulatory_convergence_summary_metrics.csv` | CSV | Aggregated empirical summary metrics for each canonical primitive and composite portfolio. |
+| `scripts/analyze_regulatory_convergence.py` | Python 3 | Python script calculating convergence rates and rendering 300 DPI publication figures. |
+| `figures/figure_regulatory_convergence_rates.png` | PNG (300 DPI) | Publication-grade chart illustrating structural convergence vs. divergence across primitives. |
+| `figures/figure_ontology_lattice.png` | PNG (300 DPI) | Formal architecture diagram of the Parameterized Constraint Lattice. |
+| `figures/figure_cross_border_data_flow.png` | PNG (300 DPI) | Architecture diagram for cross-border data transfer between West Africa and EU cloud regions. |
+| `scripts/regulatory_convergence_ontology.ipynb` | Jupyter Notebook | Interactive replication notebook demonstrating dataset loading, cross-tabulations, and visualizations. |
+| `scripts/generate_notebook.py` | Python 3 | Automated builder script creating the reproducible Jupyter notebook. |
 
 ---
 
@@ -52,12 +52,12 @@ This paper formulates an executable semantic ontology mapping 186 regulatory pro
 ### B. Re-running the Convergence Analysis and Plotting
 Execute the analysis script to regenerate summary metrics and figures:
 ```bash
-python analyze_regulatory_convergence.py
+python scripts/analyze_regulatory_convergence.py
 ```
 
 ### C. Re-generating the Interactive Notebook
 ```bash
-python generate_notebook.py
+python scripts/generate_notebook.py
 ```
 
 ```bash

@@ -31,27 +31,27 @@ PUBLICATIONS/GRCCREST/
 │   ├── paper1-compliance-control-automation-taxonomy/
 │   │   ├── README.md                  # Paper replication guide and artifact inventory
 │   │   ├── CITATION.cff               # Granular Citation File Format (CFF 1.2.0)
-│   │   ├── (simulation scripts *.py)  # Deterministic algorithms and numerical routines
-│   │   ├── (empirical data *.csv)     # Raw benchmarks and summary statistics
-│   │   └── (figures *.png)            # Publication-grade vector-crisp diagrams
+│   │   ├── scripts/                   # Simulation scripts, notebooks, and code
+│   │   ├── data/                      # Raw benchmarks and summary statistics (*.csv, *.json)
+│   │   └── figures/                   # Publication-grade vector-crisp diagrams (*.png)
 │   ├── paper2-algorithmic-regulatory-convergence-ndpa-gdpr-soc2/
 │   │   ├── README.md                  # Paper replication guide and artifact inventory
 │   │   ├── CITATION.cff               # Granular Citation File Format (CFF 1.2.0)
-│   │   ├── (simulation scripts *.py)  # Deterministic algorithms and numerical routines
-│   │   ├── (empirical data *.csv)     # Raw benchmarks and summary statistics
-│   │   └── (figures *.png)            # Publication-grade vector-crisp diagrams
+│   │   ├── scripts/                   # Simulation scripts, notebooks, and code
+│   │   ├── data/                      # Raw benchmarks and summary statistics (*.csv, *.json)
+│   │   └── figures/                   # Publication-grade vector-crisp diagrams (*.png)
 │   ├── paper3-autonomous-cloud-remediation-human-firewall-eu-ai-act/
 │   │   ├── README.md                  # Paper replication guide and artifact inventory
 │   │   ├── CITATION.cff               # Granular Citation File Format (CFF 1.2.0)
-│   │   ├── (simulation scripts *.py)  # Deterministic algorithms and numerical routines
-│   │   ├── (empirical data *.csv)     # Raw benchmarks and summary statistics
-│   │   └── (figures *.png)            # Publication-grade vector-crisp diagrams
+│   │   ├── scripts/                   # Simulation scripts, notebooks, and code
+│   │   ├── data/                      # Raw benchmarks and summary statistics (*.csv, *.json)
+│   │   └── figures/                   # Publication-grade vector-crisp diagrams (*.png)
 │   ├── paper4-economics-of-continuous-compliance-activity-based-costing/
 │   │   ├── README.md                  # Paper replication guide and artifact inventory
 │   │   ├── CITATION.cff               # Granular Citation File Format (CFF 1.2.0)
-│   │   ├── (simulation scripts *.py)  # Deterministic algorithms and numerical routines
-│   │   ├── (empirical data *.csv)     # Raw benchmarks and summary statistics
-│   │   └── (figures *.png)            # Publication-grade vector-crisp diagrams
+│   │   ├── scripts/                   # Simulation scripts, notebooks, and code
+│   │   ├── data/                      # Raw benchmarks and summary statistics (*.csv, *.json)
+│   │   └── figures/                   # Publication-grade vector-crisp diagrams (*.png)
 ├── .gitignore
 ├── CITATION.cff                       # Collective research suite citation
 └── README.md                          # Executive dashboard and paper index

@@ -34,14 +34,14 @@ Under Articles 14 and 15 of Regulation (EU) 2024/1689 (EU AI Act), this paper fo
 | :--- | :---: | :--- |
 | `paper3-autonomous-cloud-remediation-human-firewall-eu-ai-act.md` | Markdown | Full research manuscript formatted for archival peer-reviewed journal submission (29 unique peer-reviewed citations). |
 | `paper3-autonomous-cloud-remediation-human-firewall-eu-ai-act.docx` | DOCX | Compiled Word document using official reference docx template with embedded 300 DPI figures and citations. |
-| `remediation_simulation_runs.csv` | CSV | Raw Monte Carlo event log containing 10,000 simulated infrastructure mutations across 250 microservices. |
-| `remediation_summary_metrics.csv` | CSV | Aggregated empirical performance metrics across Unbounded, Manual, and Human Firewall regimes. |
-| `simulate_remediation_guardrails.py` | Python 3 | Python script executing the 10,000-event Monte Carlo simulation and rendering 300 DPI publication figures. |
-| `figure_remediation_hazard_taxonomy.png` | PNG (300 DPI) | Publication-grade diagram of the three primary autonomous remediation hazard classes. |
-| `figure_human_firewall_topology.png` | PNG (300 DPI) | Vector-crisp flowchart of the High-Judgment Human Firewall and circuit breaker dispatch. |
-| `figure_simulation_remediation_performance.png` | PNG (300 DPI) | 4-panel empirical simulation plot (MTTR, failure rates, threshold sensitivity, and audit trail completeness). |
-| `autonomous_remediation_simulation.ipynb` | Jupyter Notebook | Interactive replication notebook demonstrating simulation analysis and distributions. |
-| `generate_notebook.py` | Python 3 | Automated builder script creating the reproducible Jupyter notebook. |
+| `data/remediation_simulation_runs.csv` | CSV | Raw Monte Carlo event log containing 10,000 simulated infrastructure mutations across 250 microservices. |
+| `data/remediation_summary_metrics.csv` | CSV | Aggregated empirical performance metrics across Unbounded, Manual, and Human Firewall regimes. |
+| `scripts/simulate_remediation_guardrails.py` | Python 3 | Python script executing the 10,000-event Monte Carlo simulation and rendering 300 DPI publication figures. |
+| `figures/figure_remediation_hazard_taxonomy.png` | PNG (300 DPI) | Publication-grade diagram of the three primary autonomous remediation hazard classes. |
+| `figures/figure_human_firewall_topology.png` | PNG (300 DPI) | Vector-crisp flowchart of the High-Judgment Human Firewall and circuit breaker dispatch. |
+| `figures/figure_simulation_remediation_performance.png` | PNG (300 DPI) | 4-panel empirical simulation plot (MTTR, failure rates, threshold sensitivity, and audit trail completeness). |
+| `scripts/autonomous_remediation_simulation.ipynb` | Jupyter Notebook | Interactive replication notebook demonstrating simulation analysis and distributions. |
+| `scripts/generate_notebook.py` | Python 3 | Automated builder script creating the reproducible Jupyter notebook. |
 
 ---
 
@@ -54,12 +54,12 @@ Under Articles 14 and 15 of Regulation (EU) 2024/1689 (EU AI Act), this paper fo
 ### B. Re-running the Remediation Simulation
 Execute the simulation script to regenerate the 10,000 runs and publication figures:
 ```bash
-python simulate_remediation_guardrails.py
+python scripts/simulate_remediation_guardrails.py
 ```
 
 ### C. Re-generating the Interactive Notebook
 ```bash
-python generate_notebook.py
+python scripts/generate_notebook.py
 ```
 
 ```bash

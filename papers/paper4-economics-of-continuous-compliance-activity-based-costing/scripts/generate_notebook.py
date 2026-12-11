@@ -1,14 +1,14 @@
 #!/usr/bin/env python3
 """
-Generates the interactive research notebook for GRC-P2:
-regulatory_convergence_ontology.ipynb
+Generates the interactive research notebook for GRC-P4:
+compliance_economics_simulation.ipynb
 """
 
 import os
 import json
 
 def create_notebook():
-    notebook_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "regulatory_convergence_ontology.ipynb")
+    notebook_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "compliance_economics_simulation.ipynb")
     
     nb = {
         "cells": [
@@ -16,14 +16,14 @@ def create_notebook():
                 "cell_type": "markdown",
                 "metadata": {},
                 "source": [
-                    "# Algorithmic Regulatory Convergence\n",
-                    "## Executable Semantic Ontology Harmonizing SOC 2, ISO 27001, NIST SP 800-53, GDPR, and NDPA 2023\n",
+                    "# The Economics of Continuous Compliance\n",
+                    "## Activity-Based Costing (ABC) Model and Analytical Break-Even Frontier\n",
                     "\n",
                     "**Author:** Ige Amos Fadele  \n",
                     "**Series:** GRC Crest Technical Research Package  \n",
-                    "**Target Regulations:** AICPA SOC 2, ISO/IEC 27001:2022, NIST SP 800-53 Rev 5, EU GDPR (2016/679), and Nigeria NDPA 2023  \n",
+                    "**Discipline:** Economics of Information Security & Cloud Governance  \n",
                     "\n",
-                    "This interactive notebook demonstrates the empirical convergence of 186 international regulatory provisions into four canonical technical primitives: Identity & Access Management (IAM), Cryptographic Custody (ENC), Data Subject Rights (DSR), and Incident Telemetry (INC)."
+                    "This interactive notebook models the microeconomic dynamics of annual manual compliance audit sprints versus continuous controls monitoring (CCM) driven by real-time cloud telemetry. It derives the sawtooth decay curve, calculates cumulative vulnerability exposure, and computes the analytical break-even frontier $N^*(M)$."
                 ]
             },
             {
@@ -36,9 +36,9 @@ def create_notebook():
                     "import numpy as np\n",
                     "import matplotlib.pyplot as plt\n",
                     "\n",
-                    "# Load the 186-provision cross-jurisdictional empirical dataset\n",
-                    "df = pd.read_csv('regulatory_convergence_186_provisions.csv')\n",
-                    "print(f'Total regulatory provisions cataloged: {len(df)}')\n",
+                    "# Load the 1,000-enterprise simulation dataset\n",
+                    "df = pd.read_csv('../data/compliance_cost_simulation_runs.csv')\n",
+                    "print(f'Total simulation runs: {len(df)}')\n",
                     "df.head()"
                 ]
             },
@@ -46,9 +46,9 @@ def create_notebook():
                 "cell_type": "markdown",
                 "metadata": {},
                 "source": [
-                    "### 1. Structural Convergence by Canonical Primitive\n",
+                    "### 1. Corporate Profile Cost & Savings Comparison\n",
                     "\n",
-                    "Summary metrics across the four canonical primitives and composite portfolio:"
+                    "Empirical comparison across Startup (Profile A), Mid-Market (Profile B), and Enterprise (Profile C):"
                 ]
             },
             {
@@ -57,7 +57,7 @@ def create_notebook():
                 "metadata": {},
                 "outputs": [],
                 "source": [
-                    "summary_df = pd.read_csv('regulatory_convergence_summary_metrics.csv')\n",
+                    "summary_df = pd.read_csv('../data/compliance_economic_summary_metrics.csv')\n",
                     "summary_df"
                 ]
             },
@@ -65,9 +65,9 @@ def create_notebook():
                 "cell_type": "markdown",
                 "metadata": {},
                 "source": [
-                    "### 2. Cross-Tabulation of Framework Provisions by Primitive\n",
+                    "### 2. Empirical Break-Even Probability\n",
                     "\n",
-                    "Inspecting the distribution of each regulation across the canonical primitives:"
+                    "Analyzing what percentage of enterprises cross the break-even scale frontier ($N^*$) across regulatory multiplicities:"
                 ]
             },
             {
@@ -76,17 +76,18 @@ def create_notebook():
                 "metadata": {},
                 "outputs": [],
                 "source": [
-                    "framework_crosstab = pd.crosstab(df['framework'], df['primitive_name'])\n",
-                    "framework_crosstab"
+                    "breakeven_by_m = df.groupby('frameworks_M')['is_break_even'].mean() * 100\n",
+                    "print('Break-even probability by regulatory multiplicity (%):')\n",
+                    "print(breakeven_by_m)"
                 ]
             },
             {
                 "cell_type": "markdown",
                 "metadata": {},
                 "source": [
-                    "### 3. Visualizing Empirical Convergence Rates\n",
+                    "### 3. Visualizing Annual Expenditure Comparison\n",
                     "\n",
-                    "Plotting structural convergence vs. jurisdictional divergence:"
+                    "Comparing manual audit expenditures against continuous automated telemetry:"
                 ]
             },
             {
@@ -96,15 +97,19 @@ def create_notebook():
                 "outputs": [],
                 "source": [
                     "fig, ax = plt.subplots(figsize=(9, 4.5), dpi=150)\n",
-                    "prims = ['IAM', 'ENC', 'DSR', 'INC', 'Composite']\n",
-                    "rates = [91.4, 94.2, 78.1, 66.7, 82.6]\n",
+                    "labels = ['Profile A (Startup)', 'Profile B (Mid-Market)', 'Profile C (Enterprise)']\n",
+                    "manual = [48200, 172600, 684000]\n",
+                    "ccm = [38400, 54500, 112800]\n",
+                    "x = np.arange(len(labels))\n",
                     "\n",
-                    "ax.bar(prims, rates, color=['#047857', '#059669', '#10B981', '#34D399', '#065F46'])\n",
-                    "ax.set_ylabel('Convergence Rate (%)')\n",
-                    "ax.set_ylim(0, 105)\n",
-                    "ax.set_title('Cross-Jurisdictional Regulatory Convergence Rates')\n",
-                    "for i, v in enumerate(rates):\n",
-                    "    ax.text(i, v + 2, f'{v:.1f}%', ha='center', fontweight='bold')\n",
+                    "ax.bar(x - 0.18, manual, width=0.35, label='Manual Audits', color='#E11D48')\n",
+                    "ax.bar(x + 0.18, ccm, width=0.35, label='Continuous CCM', color='#047857')\n",
+                    "ax.set_yscale('log')\n",
+                    "ax.set_ylabel('Annual Expenditure (USD, Log Scale)')\n",
+                    "ax.set_title('Governance Cost Comparison Across Scales')\n",
+                    "ax.set_xticks(x)\n",
+                    "ax.set_xticklabels(labels)\n",
+                    "ax.legend()\n",
                     "plt.show()"
                 ]
             }

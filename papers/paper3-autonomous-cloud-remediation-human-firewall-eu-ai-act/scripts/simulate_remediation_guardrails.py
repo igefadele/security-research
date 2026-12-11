@@ -14,8 +14,8 @@ import matplotlib.patches as patches
 def run_simulation():
     np.random.seed(42)
     paper3_dir = os.path.dirname(os.path.abspath(__file__))
-    runs_csv_path = os.path.join(paper3_dir, "remediation_simulation_runs.csv")
-    summary_csv_path = os.path.join(paper3_dir, "remediation_summary_metrics.csv")
+    runs_csv_path = os.path.join(os.path.dirname(paper3_dir), "data", "remediation_simulation_runs.csv")
+    summary_csv_path = os.path.join(os.path.dirname(paper3_dir), "data", "remediation_summary_metrics.csv")
     
     N_RUNS = 10000
     print(f"[*] Simulating {N_RUNS} infrastructure mutation events...")
@@ -198,7 +198,7 @@ def run_simulation():
         ax.text(0.11, y + 0.075, title, fontsize=10.5, fontweight='bold', color=border)
         ax.text(0.11, y - 0.015, desc, fontsize=8.8, color="#1E293B", linespacing=1.35)
         
-    fig1_path = os.path.join(paper3_dir, "figure_remediation_hazard_taxonomy.png")
+    fig1_path = os.path.join(os.path.dirname(paper3_dir), "figures", "figure_remediation_hazard_taxonomy.png")
     plt.savefig(fig1_path, dpi=300, bbox_inches='tight')
     plt.close()
     print(f"[+] Saved Figure 1 to {fig1_path}")
@@ -263,7 +263,7 @@ def run_simulation():
     ax.text(0.74, 0.165, "• Trigger 1: Risk Acceptance Variance\n• Trigger 2: Unresolvable Incident\n• Trigger 3: Institutional Governance\n• Cryptographic Fiduciary Signature Token", 
             ha='center', va='center', fontsize=8, color="#1F2937", linespacing=1.3)
 
-    fig2_path = os.path.join(paper3_dir, "figure_human_firewall_topology.png")
+    fig2_path = os.path.join(os.path.dirname(paper3_dir), "figures", "figure_human_firewall_topology.png")
     plt.savefig(fig2_path, dpi=300, bbox_inches='tight')
     plt.close()
     print(f"[+] Saved Figure 2 to {fig2_path}")
@@ -327,7 +327,7 @@ def run_simulation():
     ax.set_ylim(0, 110)
 
     plt.tight_layout()
-    fig3_path = os.path.join(paper3_dir, "figure_simulation_remediation_performance.png")
+    fig3_path = os.path.join(os.path.dirname(paper3_dir), "figures", "figure_simulation_remediation_performance.png")
     plt.savefig(fig3_path, dpi=300, bbox_inches='tight')
     plt.close()
     print(f"[+] Saved Figure 3 to {fig3_path}")

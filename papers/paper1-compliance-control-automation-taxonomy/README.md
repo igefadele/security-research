@@ -32,13 +32,13 @@ This paper establishes an empirical decomposition of 144 controls across the AIC
 | :--- | :---: | :--- |
 | `paper1-compliance-control-automation-taxonomy.md` | Markdown | Full research manuscript formatted for archival peer-reviewed journal submission (28 unique peer-reviewed citations). |
 | `paper1-compliance-control-automation-taxonomy.docx` | DOCX | Compiled Word document using official reference docx template with embedded 300 DPI figures and citations. |
-| `soc2_iso27001_144_controls_taxonomy.csv` | CSV | Raw empirical control dataset cataloging all 144 controls across SOC 2 and ISO 27001 with tier classifications. |
-| `control_taxonomy_summary_metrics.csv` | CSV | Aggregated empirical summary metrics for SOC 2, ISO 27001, and the Combined Portfolio. |
-| `analyze_control_taxonomy.py` | Python 3 | Python script calculating taxonomy statistics and rendering 300 DPI publication figures. |
-| `figure_control_distribution.png` | PNG (300 DPI) | Publication-grade chart illustrating the 3-tier distribution across frameworks and combined donut breakdown. |
-| `figure_human_firewall_architecture.png` | PNG (300 DPI) | Vector-crisp diagram of the 5-layer Continuous Autonomous Governance Architecture and High-Judgment Human Firewall. |
-| `compliance_control_taxonomy_analysis.ipynb` | Jupyter Notebook | Interactive replication notebook demonstrating dataset loading, cross-tabulations, and visualizations. |
-| `generate_notebook.py` | Python 3 | Automated builder script creating the reproducible Jupyter notebook. |
+| `data/soc2_iso27001_144_controls_taxonomy.csv` | CSV | Raw empirical control dataset cataloging all 144 controls across SOC 2 and ISO 27001 with tier classifications. |
+| `data/control_taxonomy_summary_metrics.csv` | CSV | Aggregated empirical summary metrics for SOC 2, ISO 27001, and the Combined Portfolio. |
+| `scripts/analyze_control_taxonomy.py` | Python 3 | Python script calculating taxonomy statistics and rendering 300 DPI publication figures. |
+| `figures/figure_control_distribution.png` | PNG (300 DPI) | Publication-grade chart illustrating the 3-tier distribution across frameworks and combined donut breakdown. |
+| `figures/figure_human_firewall_architecture.png` | PNG (300 DPI) | Vector-crisp diagram of the 5-layer Continuous Autonomous Governance Architecture and High-Judgment Human Firewall. |
+| `scripts/compliance_control_taxonomy_analysis.ipynb` | Jupyter Notebook | Interactive replication notebook demonstrating dataset loading, cross-tabulations, and visualizations. |
+| `scripts/generate_notebook.py` | Python 3 | Automated builder script creating the reproducible Jupyter notebook. |
 
 ---
 
@@ -51,12 +51,12 @@ This paper establishes an empirical decomposition of 144 controls across the AIC
 ### B. Re-running the Taxonomy Analysis and Plotting
 Execute the analysis script to regenerate summary metrics and figures:
 ```bash
-python analyze_control_taxonomy.py
+python scripts/analyze_control_taxonomy.py
 ```
 
 ### C. Re-generating the Interactive Notebook
 ```bash
-python generate_notebook.py
+python scripts/generate_notebook.py
 ```
 
 ```bash

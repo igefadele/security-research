@@ -36,14 +36,14 @@ This paper develops a rigorous microeconomic framework applying Activity-Based C
 | :--- | :---: | :--- |
 | `paper4-economics-of-continuous-compliance-activity-based-costing.md` | Markdown | Full research manuscript formatted for archival peer-reviewed journal submission (28 unique peer-reviewed citations). |
 | `paper4-economics-of-continuous-compliance-activity-based-costing.docx` | DOCX | Compiled Word document using official reference docx template with embedded 300 DPI figures and citations. |
-| `compliance_cost_simulation_runs.csv` | CSV | Raw microeconomic simulation dataset containing 1,000 organization runs across diverse engineering scales. |
-| `compliance_economic_summary_metrics.csv` | CSV | Aggregated empirical cost metrics, break-even timelines, and labor savings for Profiles A, B, and C. |
-| `simulate_compliance_economics.py` | Python 3 | Python script executing the Activity-Based Costing simulation and generating 300 DPI publication plots. |
-| `figure_sawtooth_decay_curve.png` | PNG (300 DPI) | Publication-grade plot illustrating compliance decay dynamics under annual audits vs. automated CCM. |
-| `figure_breakeven_frontier.png` | PNG (300 DPI) | Break-even time frontier across engineering team sizes (50 to 1,500 engineers). |
-| `figure_cost_comparison_profiles.png` | PNG (300 DPI) | 3-panel comparative cost breakdown across Profiles A, B, and C showing episodic vs. continuous expenditures. |
-| `compliance_economics_simulation.ipynb` | Jupyter Notebook | Interactive replication notebook demonstrating ABC cost formulations and simulation distributions. |
-| `generate_notebook.py` | Python 3 | Automated builder script creating the reproducible Jupyter notebook. |
+| `data/compliance_cost_simulation_runs.csv` | CSV | Raw microeconomic simulation dataset containing 1,000 organization runs across diverse engineering scales. |
+| `data/compliance_economic_summary_metrics.csv` | CSV | Aggregated empirical cost metrics, break-even timelines, and labor savings for Profiles A, B, and C. |
+| `scripts/simulate_compliance_economics.py` | Python 3 | Python script executing the Activity-Based Costing simulation and generating 300 DPI publication plots. |
+| `figures/figure_sawtooth_decay_curve.png` | PNG (300 DPI) | Publication-grade plot illustrating compliance decay dynamics under annual audits vs. automated CCM. |
+| `figures/figure_breakeven_frontier.png` | PNG (300 DPI) | Break-even time frontier across engineering team sizes (50 to 1,500 engineers). |
+| `figures/figure_cost_comparison_profiles.png` | PNG (300 DPI) | 3-panel comparative cost breakdown across Profiles A, B, and C showing episodic vs. continuous expenditures. |
+| `scripts/compliance_economics_simulation.ipynb` | Jupyter Notebook | Interactive replication notebook demonstrating ABC cost formulations and simulation distributions. |
+| `scripts/generate_notebook.py` | Python 3 | Automated builder script creating the reproducible Jupyter notebook. |
 
 ---
 
@@ -56,12 +56,12 @@ This paper develops a rigorous microeconomic framework applying Activity-Based C
 ### B. Re-running the Economics Simulation
 Execute the simulation script to regenerate the 1,000 enterprise runs and publication figures:
 ```bash
-python simulate_compliance_economics.py
+python scripts/simulate_compliance_economics.py
 ```
 
 ### C. Re-generating the Interactive Notebook
 ```bash
-python generate_notebook.py
+python scripts/generate_notebook.py
 ```
 
 ```bash

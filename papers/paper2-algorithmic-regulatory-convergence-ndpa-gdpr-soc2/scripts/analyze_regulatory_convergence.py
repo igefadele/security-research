@@ -12,7 +12,7 @@ import matplotlib.patches as patches
 
 def create_and_analyze_convergence():
     paper2_dir = os.path.dirname(os.path.abspath(__file__))
-    csv_path = os.path.join(paper2_dir, "regulatory_convergence_186_provisions.csv")
+    csv_path = os.path.join(os.path.dirname(paper2_dir), "data", "regulatory_convergence_186_provisions.csv")
     
     # 186 regulatory provisions across 5 frameworks:
     # SOC 2 (2017 TSC): 61 controls
@@ -115,7 +115,7 @@ def create_and_analyze_convergence():
     })
     
     sum_df = pd.DataFrame(summary)
-    sum_csv_path = os.path.join(paper2_dir, "regulatory_convergence_summary_metrics.csv")
+    sum_csv_path = os.path.join(os.path.dirname(paper2_dir), "data", "regulatory_convergence_summary_metrics.csv")
     sum_df.to_csv(sum_csv_path, index=False)
     print(f"[+] Successfully wrote summary metrics to {sum_csv_path}")
     print(sum_df)
@@ -157,7 +157,7 @@ def create_and_analyze_convergence():
         ax.text(conv_rates[i] + div_rates[i] / 2, i, f"{div_rates[i]:.1f}%", ha='center', va='center', color='white', fontweight='bold', fontsize=9)
         
     plt.tight_layout()
-    fig1_path = os.path.join(paper2_dir, "figure_regulatory_convergence_rates.png")
+    fig1_path = os.path.join(os.path.dirname(paper2_dir), "figures", "figure_regulatory_convergence_rates.png")
     plt.savefig(fig1_path, dpi=300, bbox_inches='tight')
     plt.close()
     print(f"[+] Saved Figure 1 to {fig1_path}")
@@ -211,7 +211,7 @@ def create_and_analyze_convergence():
     # Connectors
     ax.annotate('', xy=(0.5, 0.20), xytext=(0.5, 0.27), arrowprops=dict(arrowstyle="->", color="#64748B", lw=2))
     
-    fig2_path = os.path.join(paper2_dir, "figure_ontology_lattice.png")
+    fig2_path = os.path.join(os.path.dirname(paper2_dir), "figures", "figure_ontology_lattice.png")
     plt.savefig(fig2_path, dpi=300, bbox_inches='tight')
     plt.close()
     print(f"[+] Saved Figure 2 to {fig2_path}")
@@ -261,7 +261,7 @@ def create_and_analyze_convergence():
             ha='center', va='center', fontsize=8.8, fontweight='bold', color="#1E293B")
 
     plt.tight_layout()
-    fig3_path = os.path.join(paper2_dir, "figure_cross_border_data_flow.png")
+    fig3_path = os.path.join(os.path.dirname(paper2_dir), "figures", "figure_cross_border_data_flow.png")
     plt.savefig(fig3_path, dpi=300, bbox_inches='tight')
     plt.close()
     print(f"[+] Saved Figure 3 to {fig3_path}")

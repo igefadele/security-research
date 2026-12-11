@@ -14,8 +14,8 @@ import matplotlib.pyplot as plt
 def run_simulation():
     np.random.seed(42)
     paper4_dir = os.path.dirname(os.path.abspath(__file__))
-    runs_csv_path = os.path.join(paper4_dir, "compliance_cost_simulation_runs.csv")
-    summary_csv_path = os.path.join(paper4_dir, "compliance_economic_summary_metrics.csv")
+    runs_csv_path = os.path.join(os.path.dirname(paper4_dir), "data", "compliance_cost_simulation_runs.csv")
+    summary_csv_path = os.path.join(os.path.dirname(paper4_dir), "data", "compliance_economic_summary_metrics.csv")
     
     print("[*] Simulating compliance economics and configuration drift trajectories...")
     
@@ -158,7 +158,7 @@ def run_simulation():
     
     ax.legend(loc='lower left', frameon=True, fontsize=9.2)
     plt.tight_layout()
-    fig1_path = os.path.join(paper4_dir, "figure_sawtooth_decay_curve.png")
+    fig1_path = os.path.join(os.path.dirname(paper4_dir), "figures", "figure_sawtooth_decay_curve.png")
     plt.savefig(fig1_path, dpi=300, bbox_inches='tight')
     plt.close()
     print(f"[+] Saved Figure 1 to {fig1_path}")
@@ -195,7 +195,7 @@ def run_simulation():
         
     ax.legend(loc='upper right', frameon=True, fontsize=9.2)
     plt.tight_layout()
-    fig2_path = os.path.join(paper4_dir, "figure_breakeven_frontier.png")
+    fig2_path = os.path.join(os.path.dirname(paper4_dir), "figures", "figure_breakeven_frontier.png")
     plt.savefig(fig2_path, dpi=300, bbox_inches='tight')
     plt.close()
     print(f"[+] Saved Figure 2 to {fig2_path}")
@@ -233,7 +233,7 @@ def run_simulation():
                 bbox=dict(boxstyle='round,pad=0.2', facecolor='#F8FAFC', edgecolor='#CBD5E1', lw=1.2))
         
     plt.tight_layout()
-    fig3_path = os.path.join(paper4_dir, "figure_cost_comparison_profiles.png")
+    fig3_path = os.path.join(os.path.dirname(paper4_dir), "figures", "figure_cost_comparison_profiles.png")
     plt.savefig(fig3_path, dpi=300, bbox_inches='tight')
     plt.close()
     print(f"[+] Saved Figure 3 to {fig3_path}")

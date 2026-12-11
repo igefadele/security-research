@@ -40,7 +40,7 @@ def create_notebook():
                     "import matplotlib.pyplot as plt\n",
                     "\n",
                     "# Load the 10,000-run simulation dataset\n",
-                    "df = pd.read_csv('remediation_simulation_runs.csv')\n",
+                    "df = pd.read_csv('../data/remediation_simulation_runs.csv')\n",
                     "print(f'Total simulation runs: {len(df)}')\n",
                     "df.head()"
                 ]
@@ -60,7 +60,7 @@ def create_notebook():
                 "metadata": {},
                 "outputs": [],
                 "source": [
-                    "summary_df = pd.read_csv('remediation_summary_metrics.csv')\n",
+                    "summary_df = pd.read_csv('../data/remediation_summary_metrics.csv')\n",
                     "summary_df"
                 ]
             },

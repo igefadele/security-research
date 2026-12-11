@@ -12,7 +12,7 @@ import matplotlib.patches as patches
 
 def create_and_analyze_taxonomy():
     paper1_dir = os.path.dirname(os.path.abspath(__file__))
-    csv_path = os.path.join(paper1_dir, "soc2_iso27001_144_controls_taxonomy.csv")
+    csv_path = os.path.join(os.path.dirname(paper1_dir), "data", "soc2_iso27001_144_controls_taxonomy.csv")
     
     # 61 SOC 2 Common Criteria controls:
     # Tier 1 (21 controls), Tier 2 (19 controls), Tier 3 (21 controls)
@@ -247,7 +247,7 @@ def create_and_analyze_taxonomy():
     })
     
     sum_df = pd.DataFrame(summary)
-    sum_csv_path = os.path.join(paper1_dir, "control_taxonomy_summary_metrics.csv")
+    sum_csv_path = os.path.join(os.path.dirname(paper1_dir), "data", "control_taxonomy_summary_metrics.csv")
     sum_df.to_csv(sum_csv_path, index=False)
     print(f"[+] Successfully wrote summary metrics to {sum_csv_path}")
     print(sum_df)
@@ -297,7 +297,7 @@ def create_and_analyze_taxonomy():
     ax2.set_title('(B) Combined Empirical Portfolio (N=144 Controls)', fontsize=12, fontweight='bold', pad=12)
     
     plt.tight_layout()
-    fig1_path = os.path.join(paper1_dir, "figure_control_distribution.png")
+    fig1_path = os.path.join(os.path.dirname(paper1_dir), "figures", "figure_control_distribution.png")
     plt.savefig(fig1_path, dpi=300, bbox_inches='tight')
     plt.close()
     print(f"[+] Saved Figure 1 to {fig1_path}")
@@ -348,7 +348,7 @@ def create_and_analyze_taxonomy():
             ax.annotate('', xy=(0.5, y - 0.055), xytext=(0.5, y - 0.078),
                         arrowprops=dict(arrowstyle="->", color="#64748B", lw=2.2))
             
-    fig2_path = os.path.join(paper1_dir, "figure_human_firewall_architecture.png")
+    fig2_path = os.path.join(os.path.dirname(paper1_dir), "figures", "figure_human_firewall_architecture.png")
     plt.savefig(fig2_path, dpi=300, bbox_inches='tight')
     plt.close()
     print(f"[+] Saved Figure 2 to {fig2_path}")

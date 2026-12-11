@@ -37,7 +37,7 @@ def create_notebook():
                     "import matplotlib.pyplot as plt\n",
                     "\n",
                     "# Load the physical empirical dataset\n",
-                    "df = pd.read_csv('soc2_iso27001_144_controls_taxonomy.csv')\n",
+                    "df = pd.read_csv('../data/soc2_iso27001_144_controls_taxonomy.csv')\n",
                     "print(f'Total controls loaded: {len(df)}')\n",
                     "df.head()"
                 ]
@@ -60,7 +60,7 @@ def create_notebook():
                 "metadata": {},
                 "outputs": [],
                 "source": [
-                    "summary_df = pd.read_csv('control_taxonomy_summary_metrics.csv')\n",
+                    "summary_df = pd.read_csv('../data/control_taxonomy_summary_metrics.csv')\n",
                     "summary_df"
                 ]
             },
