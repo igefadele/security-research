@@ -5,7 +5,7 @@ type: software
 authors:
   - family-names: "Fadele"
     given-names: "Ige Amos"
-    orcid: "https://orcid.org/0009-0005-7288-5188"
+    orcid: "https://orcid.org/0009-0008-1730-2124"
     affiliation: "GRC Crest / Independent"
 repository-code: "https://github.com/igefadele/grccrest-research"
 url: "https://github.com/igefadele/grccrest-research"
@@ -23,7 +23,7 @@ references:
     authors:
       - family-names: "Fadele"
         given-names: "Ige Amos"
-        orcid: "https://orcid.org/0009-0005-7288-5188"
+        orcid: "https://orcid.org/0009-0008-1730-2124"
         affiliation: "GRC Crest / Independent"
     year: 2026
     url: "https://github.com/igefadele/grccrest-research/tree/main/papers/paper1-compliance-control-automation-taxonomy"
@@ -34,7 +34,7 @@ references:
     authors:
       - family-names: "Fadele"
         given-names: "Ige Amos"
-        orcid: "https://orcid.org/0009-0005-7288-5188"
+        orcid: "https://orcid.org/0009-0008-1730-2124"
         affiliation: "GRC Crest / Independent"
     year: 2026
     url: "https://github.com/igefadele/grccrest-research/tree/main/papers/paper2-algorithmic-regulatory-convergence-ndpa-gdpr-soc2"
@@ -45,7 +45,7 @@ references:
     authors:
       - family-names: "Fadele"
         given-names: "Ige Amos"
-        orcid: "https://orcid.org/0009-0005-7288-5188"
+        orcid: "https://orcid.org/0009-0008-1730-2124"
         affiliation: "GRC Crest / Independent"
     year: 2026
     url: "https://github.com/igefadele/grccrest-research/tree/main/papers/paper3-autonomous-cloud-remediation-human-firewall-eu-ai-act"
@@ -56,7 +56,7 @@ references:
     authors:
       - family-names: "Fadele"
         given-names: "Ige Amos"
-        orcid: "https://orcid.org/0009-0005-7288-5188"
+        orcid: "https://orcid.org/0009-0008-1730-2124"
         affiliation: "GRC Crest / Independent"
     year: 2026
     url: "https://github.com/igefadele/grccrest-research/tree/main/papers/paper4-economics-of-continuous-compliance-activity-based-costing"

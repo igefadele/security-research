@@ -3,7 +3,7 @@
 ## A Formal Semantic Ontology Harmonizing SOC 2, ISO 27001, NIST SP 800-53, GDPR, and the Nigeria Data Protection Act
 
 **Author:** Ige Amos Fadele  
-**ORCID:** [https://orcid.org/0009-0005-7288-5188](https://orcid.org/0009-0005-7288-5188)  
+**ORCID:** [https://orcid.org/0009-0008-1730-2124](https://orcid.org/0009-0008-1730-2124)  
 **Academic Series:** GRC Crest Technical Research Package  
 **Focus Domain:** Regulatory Engineering, Data Sovereignty & Policy-as-Code  
 **Target Repository:** Dedicated research package for submission, verification, and empirical reproduction.

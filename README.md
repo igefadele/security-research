@@ -4,7 +4,7 @@ This repository houses the public replication packages, empirical datasets, and 
 
 > **Project Scope:** Systems Security, Compliance Automation & Regulatory Governance  
 > **Lead Researcher:** Ige Amos Fadele (GRC Crest / Independent)  
-> **ORCID:** [https://orcid.org/0009-0005-7288-5188](https://orcid.org/0009-0005-7288-5188)  
+> **ORCID:** [https://orcid.org/0009-0008-1730-2124](https://orcid.org/0009-0008-1730-2124)  
 
 ---
 

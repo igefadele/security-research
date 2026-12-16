@@ -3,7 +3,7 @@
 ## Which Compliance Controls Can Actually Be Automated? A Three-Tier Classification of SOC 2, ISO 27001, and NIST SP 800-53 for Continuous Cloud Governance
 
 **Author:** Ige Amos Fadele  
-**ORCID:** [https://orcid.org/0009-0005-7288-5188](https://orcid.org/0009-0005-7288-5188)  
+**ORCID:** [https://orcid.org/0009-0008-1730-2124](https://orcid.org/0009-0008-1730-2124)  
 **Academic Series:** GRC Crest Technical Research Package  
 **Focus Domain:** Cloud Security Governance, Systems Telemetry & Policy-as-Code  
 **Target Repository:** Dedicated research package for submission, verification, and empirical reproduction.
