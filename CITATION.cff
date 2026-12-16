@@ -7,8 +7,8 @@ authors:
     given-names: "Ige Amos"
     orcid: "https://orcid.org/0009-0005-7288-5188"
     affiliation: "GRC Crest / Independent"
-repository-code: "https://github.com/igefadele/grccrest"
-url: "https://github.com/igefadele/grccrest"
+repository-code: "https://github.com/igefadele/grccrest-research"
+url: "https://github.com/igefadele/grccrest-research"
 license: "MIT"
 date-released: "2026-11-16"
 keywords:
@@ -26,7 +26,7 @@ references:
         orcid: "https://orcid.org/0009-0005-7288-5188"
         affiliation: "GRC Crest / Independent"
     year: 2026
-    url: "https://github.com/igefadele/grccrest/tree/main/papers/paper1-compliance-control-automation-taxonomy"
+    url: "https://github.com/igefadele/grccrest-research/tree/main/papers/paper1-compliance-control-automation-taxonomy"
     scope: "Cite this reference when utilizing assets in the /papers/paper1-compliance-control-automation-taxonomy directory."
 
   - type: article
@@ -37,7 +37,7 @@ references:
         orcid: "https://orcid.org/0009-0005-7288-5188"
         affiliation: "GRC Crest / Independent"
     year: 2026
-    url: "https://github.com/igefadele/grccrest/tree/main/papers/paper2-algorithmic-regulatory-convergence-ndpa-gdpr-soc2"
+    url: "https://github.com/igefadele/grccrest-research/tree/main/papers/paper2-algorithmic-regulatory-convergence-ndpa-gdpr-soc2"
     scope: "Cite this reference when utilizing assets in the /papers/paper2-algorithmic-regulatory-convergence-ndpa-gdpr-soc2 directory."
 
   - type: article
@@ -48,7 +48,7 @@ references:
         orcid: "https://orcid.org/0009-0005-7288-5188"
         affiliation: "GRC Crest / Independent"
     year: 2026
-    url: "https://github.com/igefadele/grccrest/tree/main/papers/paper3-autonomous-cloud-remediation-human-firewall-eu-ai-act"
+    url: "https://github.com/igefadele/grccrest-research/tree/main/papers/paper3-autonomous-cloud-remediation-human-firewall-eu-ai-act"
     scope: "Cite this reference when utilizing assets in the /papers/paper3-autonomous-cloud-remediation-human-firewall-eu-ai-act directory."
 
   - type: article
@@ -59,6 +59,6 @@ references:
         orcid: "https://orcid.org/0009-0005-7288-5188"
         affiliation: "GRC Crest / Independent"
     year: 2026
-    url: "https://github.com/igefadele/grccrest/tree/main/papers/paper4-economics-of-continuous-compliance-activity-based-costing"
+    url: "https://github.com/igefadele/grccrest-research/tree/main/papers/paper4-economics-of-continuous-compliance-activity-based-costing"
     scope: "Cite this reference when utilizing assets in the /papers/paper4-economics-of-continuous-compliance-activity-based-costing directory."
 

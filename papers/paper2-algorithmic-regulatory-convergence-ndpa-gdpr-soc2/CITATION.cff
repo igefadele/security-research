@@ -7,8 +7,8 @@ authors:
     given-names: "Ige Amos"
     orcid: "https://orcid.org/0009-0005-7288-5188"
     affiliation: "GRC Crest / Independent"
-repository-code: "https://github.com/igefadele/grccrest/tree/main/papers/paper2-algorithmic-regulatory-convergence-ndpa-gdpr-soc2"
-url: "https://github.com/igefadele/grccrest"
+repository-code: "https://github.com/igefadele/grccrest-research/tree/main/papers/paper2-algorithmic-regulatory-convergence-ndpa-gdpr-soc2"
+url: "https://github.com/igefadele/grccrest-research"
 license: "MIT"
 keywords:
   - "replication package"

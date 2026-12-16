@@ -1,6 +1,6 @@
 # Continuous Cloud Compliance, AI Remediation & Governance Suite
 
-This repository houses the public replication packages, empirical datasets, and simulation code for submission-ready papers in the **GRCCREST** research series.
+This repository houses the public replication packages, empirical datasets, and simulation code for papers in the **GRCCREST** research series.
 
 > **Project Scope:** Systems Security, Compliance Automation & Regulatory Governance  
 > **Lead Researcher:** Ige Amos Fadele (GRC Crest / Independent)  
@@ -8,14 +8,14 @@ This repository houses the public replication packages, empirical datasets, and 
 
 ---
 
-## Submission-Ready Papers in this Research Suite
+## Papers in this Research Suite
 
-| Paper / Topic Slug | Paper Title | Status | Replication Package | DOI / Zenodo |
-|---|---|:---:|:---:|:---:|
-| **`paper1-compliance-control-automation-taxonomy`** | *Compliance Control Automation Taxonomy — Which Compliance Controls Can Actually Be Automated? A Three-Tier Classification of SOC 2, ISO 27001, and NIST SP 800-53 for Continuous Cloud Governance* | Submission-Ready | [`./papers/paper1-compliance-control-automation-taxonomy`](./papers/paper1-compliance-control-automation-taxonomy) | [![DOI](https://zenodo.org/badge/DOI/zenodo.pending.svg)](https://zenodo.org/) |
-| **`paper2-algorithmic-regulatory-convergence-ndpa-gdpr-soc2`** | *Algorithmic Regulatory Convergence — A Formal Semantic Ontology Harmonizing SOC 2, ISO 27001, NIST SP 800-53, GDPR, and the Nigeria Data Protection Act* | Submission-Ready | [`./papers/paper2-algorithmic-regulatory-convergence-ndpa-gdpr-soc2`](./papers/paper2-algorithmic-regulatory-convergence-ndpa-gdpr-soc2) | [![DOI](https://zenodo.org/badge/DOI/zenodo.pending.svg)](https://zenodo.org/) |
-| **`paper3-autonomous-cloud-remediation-human-firewall-eu-ai-act`** | *Autonomous Cloud Remediation and the Human Firewall — Establishing Legal Liability, Deterministic Guardrails, and Oversight Baselines Under the EU AI Act* | Submission-Ready | [`./papers/paper3-autonomous-cloud-remediation-human-firewall-eu-ai-act`](./papers/paper3-autonomous-cloud-remediation-human-firewall-eu-ai-act) | [![DOI](https://zenodo.org/badge/DOI/zenodo.pending.svg)](https://zenodo.org/) |
-| **`paper4-economics-of-continuous-compliance-activity-based-costing`** | *The Economics of Continuous Compliance — An Activity-Based Costing Model and Break-Even Analysis of Continuous Controls Monitoring (CCM) Platforms* | Submission-Ready | [`./papers/paper4-economics-of-continuous-compliance-activity-based-costing`](./papers/paper4-economics-of-continuous-compliance-activity-based-costing) | [![DOI](https://zenodo.org/badge/DOI/zenodo.pending.svg)](https://zenodo.org/) |
+| Paper / Topic Slug | Paper Title | Replication Package | DOI / Zenodo |
+|---|---|:---:|:---:|
+| **`paper1-compliance-control-automation-taxonomy`** | *Compliance Control Automation Taxonomy: Which Compliance Controls Can Actually Be Automated? A Three-Tier Classification of SOC 2, ISO 27001, and NIST SP 800-53 for Continuous Cloud Governance* | [`./papers/paper1-compliance-control-automation-taxonomy`](./papers/paper1-compliance-control-automation-taxonomy) | [![DOI](https://zenodo.org/badge/DOI/zenodo.pending.svg)](https://zenodo.org/) |
+| **`paper2-algorithmic-regulatory-convergence-ndpa-gdpr-soc2`** | *Algorithmic Regulatory Convergence: A Formal Semantic Ontology Harmonizing SOC 2, ISO 27001, NIST SP 800-53, GDPR, and the Nigeria Data Protection Act* | [`./papers/paper2-algorithmic-regulatory-convergence-ndpa-gdpr-soc2`](./papers/paper2-algorithmic-regulatory-convergence-ndpa-gdpr-soc2) | [![DOI](https://zenodo.org/badge/DOI/zenodo.pending.svg)](https://zenodo.org/) |
+| **`paper3-autonomous-cloud-remediation-human-firewall-eu-ai-act`** | *Autonomous Cloud Remediation and the Human Firewall: Establishing Legal Liability, Deterministic Guardrails, and Oversight Baselines Under the EU AI Act* | [`./papers/paper3-autonomous-cloud-remediation-human-firewall-eu-ai-act`](./papers/paper3-autonomous-cloud-remediation-human-firewall-eu-ai-act) | [![DOI](https://zenodo.org/badge/DOI/zenodo.pending.svg)](https://zenodo.org/) |
+| **`paper4-economics-of-continuous-compliance-activity-based-costing`** | *The Economics of Continuous Compliance: An Activity-Based Costing Model and Break-Even Analysis of Continuous Controls Monitoring (CCM) Platforms* | [`./papers/paper4-economics-of-continuous-compliance-activity-based-costing`](./papers/paper4-economics-of-continuous-compliance-activity-based-costing) | [![DOI](https://zenodo.org/badge/DOI/zenodo.pending.svg)](https://zenodo.org/) |
 
 ---
 
@@ -24,7 +24,7 @@ This repository houses the public replication packages, empirical datasets, and 
 This repository operates as a **modular research monorepo**. Each publication-ready paper is housed in a self-contained subfolder under `papers/` named after its specific topic:
 
 ```
-grccrest/
+grccrest-research/
 ├── .github/workflows/
 │   └── zenodo-subfolder-publish.yml   # Scoped GitHub Action for automated per-paper Zenodo deposits
 ├── papers/
@@ -69,8 +69,8 @@ Each paper subfolder is archived on Zenodo with a **permanent Zenodo Concept DOI
 
 1. **Clone the Repository:**
    ```bash
-   git clone https://github.com/igefadele/grccrest.git
-   cd grccrest
+   git clone https://github.com/igefadele/grccrest-research.git
+   cd grccrest-research
    ```
 2. **Navigate to the Target Paper Package:**
    ```bash
@@ -88,7 +88,7 @@ Each paper subfolder is archived on Zenodo with a **permanent Zenodo Concept DOI
   title={Continuous Cloud Compliance, AI Remediation & Governance Suite},
   author={Ige Amos Fadele},
   year={2026},
-  howpublished={\url{https://github.com/igefadele/grccrest}}
+  howpublished={\url{https://github.com/igefadele/grccrest-research}}
 }
 ```
 

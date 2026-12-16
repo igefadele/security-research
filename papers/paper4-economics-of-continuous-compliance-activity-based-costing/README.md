@@ -25,7 +25,7 @@ This paper develops a rigorous microeconomic framework applying Activity-Based C
 - **Profile A (Growth SaaS: 50 Eng, \$25M Rev):** Total annual compliance costs drop from **\$216,400** to **\$91,600** (**-57.7% reduction**), liberating **1,320 engineering hours/year** and achieving break-even in **5.8 months**.
 - **Profile B (Mid-Market Enterprise: 250 Eng, \$120M Rev):** Total annual compliance costs drop from **\$792,000** to **\$274,000** (**-65.4% reduction**), liberating **4,800 engineering hours/year** and achieving break-even in **3.6 months**.
 - **Profile C (Scale-Up / Large Tech: 1,200 Eng, \$600M Rev):** Total annual compliance costs drop from **\$2,840,000** to **\$810,000** (**-71.5% reduction**), liberating **17,400 engineering hours/year** and achieving break-even in **2.2 months**.
-- **Audit Preparation Burden:** Compressed from **12–16 person-weeks** down to under **2 person-days** via automated cryptographic evidence pipelines.
+- **Audit Preparation Burden:** Compressed from **12-16 person-weeks** down to under **2 person-days** via automated cryptographic evidence pipelines.
 - **Risk Exposure Reduction:** Unmonitored configuration drift drops by **>99%** through continuous automated controls.
 
 ---
