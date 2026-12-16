@@ -3,6 +3,7 @@
 ## An Activity-Based Costing Model and Break-Even Analysis of Continuous Controls Monitoring (CCM) Platforms
 
 **Author:** Ige Amos Fadele  
+**ORCID:** [https://orcid.org/0009-0005-7288-5188](https://orcid.org/0009-0005-7288-5188)  
 **Academic Series:** GRC Crest Technical Research Package  
 **Focus Domain:** Economics of Information Security & Microeconomic Optimization  
 **Target Repository:** Dedicated research package for submission, verification, and empirical reproduction.

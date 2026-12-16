@@ -86,7 +86,7 @@ Each paper subfolder is archived on Zenodo with a **permanent Zenodo Concept DOI
 ```bibtex
 @misc{fadele2026_grccrest_suite,
   title={Continuous Cloud Compliance, AI Remediation & Governance Suite},
-  author={Ige Amos Fadele},
+  author={Fadele, Ige Amos},
   year={2026},
   howpublished={\url{https://github.com/igefadele/grccrest-research}}
 }
