@@ -30,8 +30,7 @@ This paper formulates an executable semantic ontology mapping 186 regulatory pro
 
 | File Name | Format | Description |
 | :--- | :---: | :--- |
-| `paper2-algorithmic-regulatory-convergence-ndpa-gdpr-soc2.md` | Markdown | Full research manuscript formatted for archival peer-reviewed journal submission (29 unique peer-reviewed citations). |
-| `paper2-algorithmic-regulatory-convergence-ndpa-gdpr-soc2.docx` | DOCX | Compiled Word document using official reference docx template with embedded 300 DPI figures and citations. |
+| `Preprint / Manuscript PDF` | PDF | Available via Zenodo / arXiv DOI archive (see root [README](../../README.md)). |
 | `data/regulatory_convergence_186_provisions.csv` | CSV | Raw empirical cross-jurisdictional dataset cataloging 186 provisions across the 5 frameworks. |
 | `data/regulatory_convergence_summary_metrics.csv` | CSV | Aggregated empirical summary metrics for each canonical primitive and composite portfolio. |
 | `scripts/analyze_regulatory_convergence.py` | Python 3 | Python script calculating convergence rates and rendering 300 DPI publication figures. |
@@ -47,7 +46,6 @@ This paper formulates an executable semantic ontology mapping 186 regulatory pro
 
 ### A. Environment Requirements
 - Python 3.9+ with `numpy`, `pandas`, and `matplotlib`.
-- Pandoc 3.0+ with citeproc for document compilation.
 
 ### B. Re-running the Convergence Analysis and Plotting
 Execute the analysis script to regenerate summary metrics and figures:
@@ -58,12 +56,6 @@ python scripts/analyze_regulatory_convergence.py
 ### C. Re-generating the Interactive Notebook
 ```bash
 python scripts/generate_notebook.py
-```
-
-```bash
-pandoc paper2-algorithmic-regulatory-convergence-ndpa-gdpr-soc2.md \
-  --citeproc \
-  -o paper2-algorithmic-regulatory-convergence-ndpa-gdpr-soc2.docx
 ```
 
 ---

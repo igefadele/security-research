@@ -30,8 +30,7 @@ This paper establishes an empirical decomposition of 144 controls across the AIC
 
 | File Name | Format | Description |
 | :--- | :---: | :--- |
-| `paper1-compliance-control-automation-taxonomy.md` | Markdown | Full research manuscript formatted for archival peer-reviewed journal submission (28 unique peer-reviewed citations). |
-| `paper1-compliance-control-automation-taxonomy.docx` | DOCX | Compiled Word document using official reference docx template with embedded 300 DPI figures and citations. |
+| `Preprint / Manuscript PDF` | PDF | Available via Zenodo / arXiv DOI archive (see root [README](../../README.md)). |
 | `data/soc2_iso27001_144_controls_taxonomy.csv` | CSV | Raw empirical control dataset cataloging all 144 controls across SOC 2 and ISO 27001 with tier classifications. |
 | `data/control_taxonomy_summary_metrics.csv` | CSV | Aggregated empirical summary metrics for SOC 2, ISO 27001, and the Combined Portfolio. |
 | `scripts/analyze_control_taxonomy.py` | Python 3 | Python script calculating taxonomy statistics and rendering 300 DPI publication figures. |
@@ -46,7 +45,6 @@ This paper establishes an empirical decomposition of 144 controls across the AIC
 
 ### A. Environment Requirements
 - Python 3.9+ with `numpy`, `pandas`, and `matplotlib`.
-- Pandoc 3.0+ with citeproc for document compilation.
 
 ### B. Re-running the Taxonomy Analysis and Plotting
 Execute the analysis script to regenerate summary metrics and figures:
@@ -57,12 +55,6 @@ python scripts/analyze_control_taxonomy.py
 ### C. Re-generating the Interactive Notebook
 ```bash
 python scripts/generate_notebook.py
-```
-
-```bash
-pandoc paper1-compliance-control-automation-taxonomy.md \
-  --citeproc \
-  -o paper1-compliance-control-automation-taxonomy.docx
 ```
 
 ---

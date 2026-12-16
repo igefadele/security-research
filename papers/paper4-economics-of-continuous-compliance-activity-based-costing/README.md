@@ -34,8 +34,7 @@ This paper develops a rigorous microeconomic framework applying Activity-Based C
 
 | File Name | Format | Description |
 | :--- | :---: | :--- |
-| `paper4-economics-of-continuous-compliance-activity-based-costing.md` | Markdown | Full research manuscript formatted for archival peer-reviewed journal submission (28 unique peer-reviewed citations). |
-| `paper4-economics-of-continuous-compliance-activity-based-costing.docx` | DOCX | Compiled Word document using official reference docx template with embedded 300 DPI figures and citations. |
+| `Preprint / Manuscript PDF` | PDF | Available via Zenodo / arXiv DOI archive (see root [README](../../README.md)). |
 | `data/compliance_cost_simulation_runs.csv` | CSV | Raw microeconomic simulation dataset containing 1,000 organization runs across diverse engineering scales. |
 | `data/compliance_economic_summary_metrics.csv` | CSV | Aggregated empirical cost metrics, break-even timelines, and labor savings for Profiles A, B, and C. |
 | `scripts/simulate_compliance_economics.py` | Python 3 | Python script executing the Activity-Based Costing simulation and generating 300 DPI publication plots. |
@@ -51,7 +50,6 @@ This paper develops a rigorous microeconomic framework applying Activity-Based C
 
 ### A. Environment Requirements
 - Python 3.9+ with `numpy`, `pandas`, and `matplotlib`.
-- Pandoc 3.0+ with citeproc for document compilation.
 
 ### B. Re-running the Economics Simulation
 Execute the simulation script to regenerate the 1,000 enterprise runs and publication figures:
@@ -62,13 +60,6 @@ python scripts/simulate_compliance_economics.py
 ### C. Re-generating the Interactive Notebook
 ```bash
 python scripts/generate_notebook.py
-```
-
-```bash
-pandoc paper4-economics-of-continuous-compliance-activity-based-costing.md \
-  --citeproc \
-  --resource-path=. \
-  -o paper4-economics-of-continuous-compliance-activity-based-costing.docx
 ```
 
 ---

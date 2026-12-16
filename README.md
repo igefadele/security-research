@@ -24,7 +24,7 @@ This repository houses the public replication packages, empirical datasets, and 
 This repository operates as a **modular research monorepo**. Each publication-ready paper is housed in a self-contained subfolder under `papers/` named after its specific topic:
 
 ```
-PUBLICATIONS/GRCCREST/
+grccrest/
 ├── .github/workflows/
 │   └── zenodo-subfolder-publish.yml   # Scoped GitHub Action for automated per-paper Zenodo deposits
 ├── papers/
@@ -59,15 +59,9 @@ PUBLICATIONS/GRCCREST/
 
 ---
 
-## Zenodo DOI Architecture
+## Zenodo DOI & Archival Releases
 
-Each paper subfolder is released with a **permanent Zenodo Concept DOI** representing the work across its lifecycle, alongside versioned snapshot DOIs (`<slug>-v<version>`) corresponding to specific peer-reviewed revisions.
-
-To publish a specific paper package to Zenodo:
-```bash
-git tag paper1-compliance-control-automation-taxonomy-v1.0.0
-git push origin paper1-compliance-control-automation-taxonomy-v1.0.0
-```
+Each paper subfolder is archived on Zenodo with a **permanent Zenodo Concept DOI** representing the work across its lifecycle, alongside versioned snapshot DOIs (`<slug>-v<version>`) corresponding to specific peer-reviewed revisions. Reviewers and readers can access the frozen archival snapshots and cite specific versions directly via the Zenodo badges in the table above or the `CITATION.cff` file inside each paper directory.
 
 ---
 
