@@ -1,4 +1,4 @@
-# Autonomous Cloud Remediation and the Human Firewall
+# Autonomous Cloud Remediation and the Human Firewall: Establishing Legal Liability, Deterministic Guardrails, and Oversight Baselines Under the EU AI Act
 
 ## Establishing Legal Liability, Deterministic Guardrails, and Oversight Baselines Under the EU AI Act
 

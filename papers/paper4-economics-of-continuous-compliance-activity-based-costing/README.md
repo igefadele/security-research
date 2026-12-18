@@ -1,4 +1,4 @@
-# The Economics of Continuous Compliance
+# The Economics of Continuous Compliance: An Activity-Based Costing Model of Automated Cloud Telemetry versus Periodic Audit Sprints
 
 ## An Activity-Based Costing Model and Break-Even Analysis of Continuous Controls Monitoring (CCM) Platforms
 

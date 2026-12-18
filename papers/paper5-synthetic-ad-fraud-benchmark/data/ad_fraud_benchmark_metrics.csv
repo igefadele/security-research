@@ -1,0 +1,5 @@
+Model,Accuracy,Precision,Recall,F1_Score,ROC_AUC,Recall_CookieStuffing,Recall_BotLead,Recall_SybilRing
+Logistic Regression,0.9999,0.9996,1.0,0.9998,1.0,1.0,1.0,1.0
+Random Forest,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+Gradient Boosting,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+Isolation Forest,0.9448,0.8652,0.8576,0.8614,0.9852,0.6753,0.9578,0.9939

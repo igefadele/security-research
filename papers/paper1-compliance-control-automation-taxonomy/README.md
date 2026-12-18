@@ -1,4 +1,4 @@
-# Compliance Control Automation Taxonomy
+# Which Compliance Controls Can Actually Be Automated? A Three-Tier Classification of SOC 2, ISO 27001, and NIST SP 800-53 for Continuous Cloud Governance
 
 ## Which Compliance Controls Can Actually Be Automated? A Three-Tier Classification of SOC 2, ISO 27001, and NIST SP 800-53 for Continuous Cloud Governance
 

@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you utilize these research artifacts, simulation models, or empirical datasets, please cite this package and the associated paper as below."
+title: "Replication Package: Cross-Facility Telemetry and Patient Privacy in Federated Health Platforms: Evaluating the Nigeria Data Protection Act (NDPA 2023) Against GDPR and HIPAA"
+type: dataset
+authors:
+  - family-names: "Fadele"
+    given-names: "Ige Amos"
+    orcid: "https://orcid.org/0009-0008-1730-2124"
+    affiliation: "Savadub Institute / Independent"
+repository-code: "https://github.com/igefadele/security-research/tree/main/papers/paper8-health-data-sovereignty-ndpa-gdpr"
+url: "https://github.com/igefadele/security-research"
+license: "MIT"
+keywords:
+  - "replication package"
+  - "open science"
+  - "security"
+  - "health-data-sovereignty-ndpa-gdpr"
+
+preferred-citation:
+  type: article
+  title: "Cross-Facility Telemetry and Patient Privacy in Federated Health Platforms: Evaluating the Nigeria Data Protection Act (NDPA 2023) Against GDPR and HIPAA"
+  authors:
+    - family-names: "Fadele"
+      given-names: "Ige Amos"
+      orcid: "https://orcid.org/0009-0008-1730-2124"
+      affiliation: "Savadub Institute / Independent"
+  year: 2026

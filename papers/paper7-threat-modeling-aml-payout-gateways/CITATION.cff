@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you utilize these research artifacts, simulation models, or empirical datasets, please cite this package and the associated paper as below."
+title: "Replication Package: Security Threat Modeling and AML/KYC Compliance for Automated Affiliate Payout Gateways"
+type: dataset
+authors:
+  - family-names: "Fadele"
+    given-names: "Ige Amos"
+    orcid: "https://orcid.org/0009-0008-1730-2124"
+    affiliation: "Savadub Institute / Independent"
+repository-code: "https://github.com/igefadele/security-research/tree/main/papers/paper7-threat-modeling-aml-payout-gateways"
+url: "https://github.com/igefadele/security-research"
+license: "MIT"
+keywords:
+  - "replication package"
+  - "open science"
+  - "security"
+  - "threat-modeling-aml-payout-gateways"
+
+preferred-citation:
+  type: article
+  title: "Security Threat Modeling and AML/KYC Compliance for Automated Affiliate Payout Gateways"
+  authors:
+    - family-names: "Fadele"
+      given-names: "Ige Amos"
+      orcid: "https://orcid.org/0009-0008-1730-2124"
+      affiliation: "Savadub Institute / Independent"
+  year: 2026

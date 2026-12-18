@@ -1,0 +1,10 @@
+metric,value,unit
+Total Synthetic Click Events,10000,Events
+Unique CIDs Generated (Day 1),3000,Hashes
+Intra-Day CID Collision Rate,70.0000%,Percentage
+Cross-Day Salt Rotation Overlap,0,Identical Hashes (0 = Unlinkable)
+Mean Hashing Latency,0.0044,Milliseconds / Event
+99th Percentile Latency,0.0116,Milliseconds / Event
+Sample IPv4 Edge Truncation,197.210.64.185 -> 197.210.64.0,Subnet Anonymized (/24)
+Sample IPv6 Edge Truncation,2001:0db8:85a3:0000:0000:8a2e:0370:7334 -> 2001:db8:85a3::,Subnet Anonymized (/48)
+Statutory Anonymization Status,COMPLIANT (NDPA Sec. 24 & GDPR Recital 30),Audit Verdict

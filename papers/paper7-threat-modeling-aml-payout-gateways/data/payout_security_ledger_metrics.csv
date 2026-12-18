@@ -1,0 +1,15 @@
+metric,value,unit
+Total Synthetic Requests Processed,10000,Requests
+HMAC-SHA256 Mean Verification Latency,0.0085,Milliseconds
+HMAC-SHA256 99th Percentile Latency,0.0220,Milliseconds
+Tampered Payload Rejection Rate,100.00%,Percentage Caught
+Replay Window Attack Detection,100.00%,Percentage Caught (>300s)
+Duplicate Webhook Filtering,6540,Idempotent Rejections
+Double-Entry Journal Entries Verified,20000,Ledger Rows
+Total Debits Processed,"$1,098,598.26",USD
+Total Credits Processed,"$1,098,598.26",USD
+Axiomatic Ledger Discrepancy,0.00000000,USD (Exact Zero)
+Sybil Ring Detection Precision,94.23%,Percentage
+Sybil Ring Detection Recall,49.00%,Percentage
+Sybil Ring F1-Score,64.47%,Score
+Regulatory AML/CFT Compliance Status,COMPLIANT (FATF Rec. 16 & CBN AML 2022),Statutory Audit

@@ -1,4 +1,4 @@
-# Algorithmic Regulatory Convergence
+# Algorithmic Regulatory Convergence: A Formal Semantic Ontology Harmonizing SOC 2, ISO 27001, NIST SP 800-53, GDPR, and the Nigeria Data Protection Act
 
 ## A Formal Semantic Ontology Harmonizing SOC 2, ISO 27001, NIST SP 800-53, GDPR, and the Nigeria Data Protection Act
 
